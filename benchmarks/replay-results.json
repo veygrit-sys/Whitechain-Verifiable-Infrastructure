@@ -1,0 +1,77 @@
+{
+  "scope": "saved public RPC replay only; no new live samples; no independent L1 consensus; timing illustrative small cached process, not full SDK",
+  "proof_results": [
+    {
+      "fixture": "mainnet.json",
+      "observed_block": "0x3596611",
+      "state_root": "0x39b5b0445ff617f68c24c0699ef92b36b189fab75003580e9d1fe51332152a89",
+      "paths": 7,
+      "unique_nodes": 28,
+      "canonical_json_bytes": 21897,
+      "zlib_json_bytes": 9841,
+      "P_packet_bytes": 8346,
+      "P_vs_zlib_reduction_pct": 15.192,
+      "negative_controls": {
+        "wrong_root": true,
+        "altered_balance": true,
+        "packet_wrong_root": true,
+        "packet_truncated": true
+      },
+      "individual_cold_verify": {
+        "p50_us": 467.243,
+        "p95_us": 1050.699
+      },
+      "packet_cold_decode": {
+        "p50_us": 378.661,
+        "p95_us": 620.841
+      },
+      "independent_finality": false
+    },
+    {
+      "fixture": "testnet-latest-proof.json",
+      "observed_block": "0xfd9ed6",
+      "state_root": "0x06561e8a0096d8e469aea0ffc741577e68c56fca053111130619449ad63d4b04",
+      "paths": 1,
+      "unique_nodes": 5,
+      "canonical_json_bytes": 4331,
+      "zlib_json_bytes": 2419,
+      "P_packet_bytes": 2103,
+      "P_vs_zlib_reduction_pct": 13.063,
+      "negative_controls": {
+        "wrong_root": true,
+        "altered_balance": true,
+        "packet_wrong_root": true,
+        "packet_truncated": true
+      },
+      "individual_cold_verify": {
+        "p50_us": 50.124,
+        "p95_us": 144.485
+      },
+      "packet_cold_decode": {
+        "p50_us": 53.369,
+        "p95_us": 158.795
+      },
+      "independent_finality": false
+    }
+  ],
+  "anchors": [
+    {
+      "fixture": "mainnet-super.json",
+      "L1_block": "0x1978a77",
+      "L2_block": "0x35231d9",
+      "local_output_root_match": true,
+      "singleton_super_root_match": true,
+      "registry_reported_valid": true,
+      "independently_authenticated_L1": false
+    },
+    {
+      "fixture": "testnet-super.json",
+      "L1_block": "0xbd5fba",
+      "L2_block": "0xf23548",
+      "local_output_root_match": true,
+      "singleton_super_root_match": true,
+      "registry_reported_valid": true,
+      "independently_authenticated_L1": false
+    }
+  ]
+}
