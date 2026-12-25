@@ -1,0 +1,20 @@
+'Whitechain.chainBinding' does not depend on any axioms
+'Whitechain.rootBinding' does not depend on any axioms
+'Whitechain.versionBinding' does not depend on any axioms
+'Whitechain.composePredicate' does not depend on any axioms
+'Whitechain.losslessLookup' does not depend on any axioms
+'Whitechain.restoreFromExactDelta' depends on axioms: [propext, Quot.sound]
+'Whitechain.mismatchRejected' does not depend on any axioms
+'Whitechain.migrationSumTwo' depends on axioms: [propext, Quot.sound]
+'Whitechain.conservation' depends on axioms: [propext, Quot.sound]
+'Whitechain.noNegativeDebit' depends on axioms: [propext, Quot.sound]
+'Whitechain.consumedNotFresh' does not depend on any axioms
+'Whitechain.consumePreserves' does not depend on any axioms
+'Whitechain.consumeIdempotent' does not depend on any axioms
+'Whitechain.consumeCommutes' does not depend on any axioms
+'Whitechain.feeMonotone' depends on axioms: [propext, Quot.sound]
+'Whitechain.notBeforeDeadline' depends on axioms: [propext, Quot.sound]
+'Whitechain.invalidGame' does not depend on any axioms
+'Whitechain.retryBound' depends on axioms: [propext, Quot.sound]
+'Whitechain.invariantTrace' does not depend on any axioms
+'Whitechain.modularAdd' depends on axioms: [propext]
