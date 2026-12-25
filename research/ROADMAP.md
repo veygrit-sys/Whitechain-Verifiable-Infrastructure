@@ -68,3 +68,7 @@ The original 20 items remain active; see [progress](PROGRESS.tsv) for partial ev
 ## Evidence record
 
 Each result must record ID, status (candidate / matched-known / counterexample / tested / formally-proved / independently-reproduced), sources, commit, assumptions, baseline, actual metrics, failures, raw evidence and limitations. No automatic promotion from text similarity, benchmark claims, or a formal proof of a weaker abstraction.
+
+## Additional acceptance tests
+
+[Ten follow-up checks](extension.tsv) and [SQLite recovery and Lean evidence](restart.md). For the next WC-002, WC-011 and WC-020 reviews include WCE-04, WCE-03 and WCE-10 respectively.
