@@ -6,11 +6,16 @@ Independent research and development of a lightweight, verifiable infrastructure
 
 Deliver a reusable Rust/WASM/TypeScript verification SDK and reproducible benchmarks for state proofs, Ethereum settlement, bridge status, wallet recovery and payment reconciliation. The project builds on existing Ethereum research instead of duplicating its source of truth.
 
-**Status:** research initialization. No Whitechain-specific SDK, adoption, performance result or independent finality proof is claimed by this repository yet.
+**Status:** first evidence round completed (2026-12-26). Saved public RPC state proofs (7 mainnet + 1 testnet paths) were replayed; two provider-reported singleton super roots were recomputed. Twenty abstract Lean lemmas compiled. A synthetic one-million-row 256-bit addition benchmark agreed across Rust, C++ and a Python oracle. No independent L1 consensus proof, production SDK, real user adoption, or 20x/90% end-to-end result is claimed.
 
 ## Research roadmap
 
 See [research/ROADMAP.md](research/ROADMAP.md) for priority questions, candidate lemmas, acceptance conditions and the planned 300-question catalog. Candidates are not solved or novel until checked.
+
+- [100 hypotheses/design propositions](research/conjectures.tsv) and [300 associated work packages](research/questions.tsv) (theory, counterexamples, verification).
+- [Screening and semantic grouping](research/REVIEW.md) and [20-area evidence ledger](research/PROGRESS.tsv).
+- [Lean core](formal/Core.lean) and [actual axiom log](formal/lean.log).
+- [Reproducible evidence and limitations](benchmarks/README.md), [saved RPC replay results](benchmarks/replay-results.json), [synthetic native arithmetic](benchmarks/native/results.json).
 
 ## Upstream research
 
