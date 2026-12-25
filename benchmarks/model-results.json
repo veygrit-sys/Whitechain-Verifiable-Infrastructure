@@ -1,0 +1,45 @@
+{
+  "WC-003": {
+    "bounded": 225,
+    "partial_snapshot_counterexample": true
+  },
+  "WC-007": {
+    "exact_scalar_delta_cases": 1024,
+    "not_MPT_diff": true
+  },
+  "WC-008": {
+    "synthetic_accounting_cases": 2176
+  },
+  "WC-009": {
+    "abstract_guard_cases": 256,
+    "not_OP_bridge_semantics": true
+  },
+  "WC-012": {
+    "fee_examples": 256,
+    "not_fee_prediction": true
+  },
+  "WC-010/WC-011/WC-015": {
+    "synthetic_requests": 4000,
+    "distinct_committed_ids": 1000,
+    "workers": 4,
+    "balance": 0,
+    "rollback_checked": true,
+    "not_throughput_benchmark": true
+  },
+  "WC-013/WC-014": {
+    "abstract_authorization_cases": 128,
+    "no_live_signature_or_WB_Soul": true
+  },
+  "WC-016": {
+    "domain": 16,
+    "single_threshold_classes": 2,
+    "repeated_threshold_classes": 16
+  },
+  "WC-017": {
+    "abstract_cache_cases": 32
+  },
+  "WC-018": {
+    "bounded_traces": 3125,
+    "not_contract_bytecode": true
+  }
+}
