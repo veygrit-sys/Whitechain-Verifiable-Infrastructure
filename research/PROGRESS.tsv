@@ -1,0 +1,21 @@
+id	evidence_type	current_evidence	remaining_gate
+WC-001	ARCHIVED_REAL_REPLAY	7 mainnet + 1 testnet state proof paths, wrong root and tampered balance rejected	Independent header trust, absence coverage, wider sample
+WC-002	ARCHIVED_REAL_REPLAY	2 provider-reported singleton super roots recomputed	Ethereum consensus authentication, authenticated L1 contract execution
+WC-003	BOUNDED_MODEL	225 finite accounting cases, partial snapshot counterexample, migrationSumTwo	Obtain authorized complete migration snapshots and mapping
+WC-004	ARCHIVED_REAL_REPLAY	Native balance fields verified as proof components	Broader WBT balances and 256-bit SDK integration
+WC-005	ARCHIVED_REAL_REPLAY	P vs zlib JSON payload 15.192% mainnet, 13.063% testnet reduction	Actual wire bytes and broader matched workloads
+WC-006	ARCHIVED_REAL_REPLAY	Aggregated P packet reconstructed 8 paths over two roots	General trie proof and larger distinct samples
+WC-007	BOUNDED_MODEL	1024 scalar delta cases; abstract root/version lemmas	Whitechain genuine cross-root recovery and cache limits
+WC-008	BOUNDED_MODEL	2176 synthetic accounting cases including in-flight value	Actual bridge receipts and independently authenticated states
+WC-009	BOUNDED_MODEL	256 guard cases, abstract deadline and validity lemmas	Real configured withdrawal logic and historical events
+WC-010	LOCAL_IMPLEMENTATION	SQLite 4000 duplicate requests, 1000 IDs committed, invariant and rollback	Durable crash recovery, real payment authorization integration
+WC-011	LOCAL_IMPLEMENTATION	4 independent SQLite connections, atomic ID consumption	Partitioned parallel throughput and real settlement
+WC-012	BOUNDED_MODEL	256 arithmetic fee examples, monotonicity lemma	Actual fee data and prediction calibration
+WC-013	BOUNDED_MODEL	128 shared authorization cases with WC-014	Actual compatible x402 SDK, signed request and facilitator interface
+WC-014	BOUNDED_MODEL	Same 128 shared authorization cases, no double count	Verify current WB Soul scheme and authorized public examples
+WC-015	LOCAL_IMPLEMENTATION	Same SQLite test with exact ID independent reconciliation	Public ledger event coverage and performance
+WC-016	BOUNDED_MODEL	16 balances: 2 single-threshold vs 16 repeated-query classes	Real privacy predicates and quantified threat model
+WC-017	BOUNDED_MODEL	32 root/authentication guard cases and domain lemmas	RPC failure and reorg replay with actual saved samples
+WC-018	BOUNDED_MODEL	3125 finite traces with abstract invariant	Actual contract bytecode/model refinement
+WC-019	LOCAL_SYNTHETIC_BENCH	1M 256-bit additions, Rust/C++ full output agrees with Python	SDK JSON and WASM, ordinary vs wide stratification, memory measurement
+WC-020	LEAN_PARTIAL	20 compiled abstract lemmas, axiom report recorded	Full trie/protocol refinement, independent verification environment
