@@ -1,0 +1,45 @@
+{
+  "rows": 1000000,
+  "scope": "synthetic integer arithmetic, not SDK, not live blockchain",
+  "input_sha256": "bc653c27d5ccced27a17215b883b7126cb3c6840f341fda9c87174f903bc87f2",
+  "reference_sha256": "7b466bc0363771fdf529e21501b055e0f7fe13ff941dca9d6bd15d8eff357a22",
+  "output_bytes": 33000000,
+  "runs": [
+    {
+      "implementation": "cpp",
+      "runs": [
+        {
+          "seconds": 0.1448882849945221,
+          "peak_rss_KiB": 12032
+        },
+        {
+          "seconds": 0.12911761799477972,
+          "peak_rss_KiB": 12032
+        },
+        {
+          "seconds": 0.3314209899981506,
+          "peak_rss_KiB": 12032
+        }
+      ],
+      "verified_output_sha256": "7b466bc0363771fdf529e21501b055e0f7fe13ff941dca9d6bd15d8eff357a22"
+    },
+    {
+      "implementation": "rust",
+      "runs": [
+        {
+          "seconds": 0.0673660610045772,
+          "peak_rss_KiB": 12032
+        },
+        {
+          "seconds": 0.05745580898656044,
+          "peak_rss_KiB": 12032
+        },
+        {
+          "seconds": 0.04976947599789128,
+          "peak_rss_KiB": 12032
+        }
+      ],
+      "verified_output_sha256": "7b466bc0363771fdf529e21501b055e0f7fe13ff941dca9d6bd15d8eff357a22"
+    }
+  ]
+}
