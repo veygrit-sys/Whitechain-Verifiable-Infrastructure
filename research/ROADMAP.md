@@ -1,6 +1,6 @@
 # Research roadmap / 研究計画
 
-All items are proposed, not solved. First reproduce upstream evidence, then run Mathematical-Knowledge-Base/integrated/scan.py; record possible matches, assumptions, forward/reverse reductions and counterexamples. No novelty claim without prior-art review.
+The original 20 items remain active; see [progress](PROGRESS.tsv) for partial evidence. No parent item is fully solved. First reproduce upstream evidence, then run Mathematical-Knowledge-Base/integrated/scan.py; record possible matches, assumptions, forward/reverse reductions and counterexamples. No novelty claim without prior-art review.
 
 ## Priority questions
 
@@ -50,15 +50,9 @@ All items are proposed, not solved. First reproduce upstream evidence, then run 
 19. Withdrawal state transitions for a fixed valid dispute game; explicitly handle invalidation and re-proving.
 20. Composition of independently verified predicates with consistent anchors and trust assumptions.
 
-## Planned catalog (300 candidates, not yet registered)
+## Registered candidate catalog (2026-12-26)
 
-- 60 state proof and compression
-- 50 L1/L2 consistency and finality
-- 30 migration continuity
-- 40 wallet and RPC
-- 40 settlement and bridge
-- 30 WBT / identity / privacy
-- 50 formal verification / safety
+[100 candidate propositions](conjectures.tsv) across the 20 parent areas (five per area). [300 linked work packages](questions.tsv), three per proposition: theory, counterexample, verification. Each parent has 15 tasks. This replaces the provisional unequal allocation. See [initial screening](REVIEW.md); not 300 independent mathematical questions or 100 novel conjectures. Do not mark a parent solved from partial evidence.
 
 ## First evidence gates
 
