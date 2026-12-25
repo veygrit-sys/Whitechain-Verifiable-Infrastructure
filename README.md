@@ -28,13 +28,9 @@ These are existing research references, not claims that their Ethereum measureme
 - Compare equivalent workloads, security guarantees, output formats, hardware and resource limits against maintained reference implementations.
 - Preserve failures, counterexamples, p50/p95, raw measurements and reproducibility instructions.
 
-## Funding roadmap (proposed)
-
-The [Whitechain Builders Program](https://whitechain.io/builders) lists up to $300,000 per eligible team, milestone-based. Proposed allocation: $80,000 for validated existing work plus Whitechain integration, $120,000 for SDK and research delivery, $100,000 for deployment, independent review and adoption. Eligibility, treatment of prior work, funding terms and awards depend on program approval. No application or award is claimed.
-
 ## Research safeguards
 
-Read-only public RPC, permitted rate limits, locally cached public fixtures, local simulations and testnet faucet use only. No paid services or live-value transactions in pre-grant research. Do not publish private data, credentials or unsupported claims. An RPC-reported root is not independently authenticated consensus. An incomplete historical migration snapshot cannot prove global asset continuity.
+Read-only public RPC, permitted rate limits, locally cached public fixtures, local simulations and testnet faucet use only. No paid services or live-value transactions during research. Do not publish private data, credentials or unsupported claims. An RPC-reported root is not independently authenticated consensus. An incomplete historical migration snapshot cannot prove global asset continuity.
 
 ## Official references
 
