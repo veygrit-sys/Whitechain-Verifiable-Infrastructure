@@ -1,0 +1,5 @@
+'WC5.refreshValid' does not depend on any axioms
+'WC5.refine' depends on axioms: [propext]
+'WC5.charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WC5.recover' does not depend on any axioms
+'receipts' does not depend on any axioms
