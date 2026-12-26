@@ -1,0 +1,10 @@
+{"mode": "sequential", "ms": 8.720881, "rss_kib": 15872, "rows": 100000, "accepted": 7770}
+{"mode": "threshold", "ms": 4.022597, "rss_kib": 15872, "rows": 100000, "accepted": 7770}
+{"mode": "threshold", "ms": 4.224475, "rss_kib": 15872, "rows": 100000, "accepted": 7770}
+{"mode": "sequential", "ms": 6.726762, "rss_kib": 15872, "rows": 100000, "accepted": 7770}
+{"mode": "sequential", "ms": 8.760769, "rss_kib": 15872, "rows": 100000, "accepted": 7770}
+{"mode": "threshold", "ms": 4.903336, "rss_kib": 15872, "rows": 100000, "accepted": 7770}
+{"mode": "threshold", "ms": 3.287004, "rss_kib": 15872, "rows": 100000, "accepted": 7770}
+{"mode": "sequential", "ms": 7.744612, "rss_kib": 15872, "rows": 100000, "accepted": 7770}
+{"mode": "sequential", "ms": 8.042742, "rss_kib": 15872, "rows": 100000, "accepted": 7770}
+{"mode": "threshold", "ms": 3.569399, "rss_kib": 15872, "rows": 100000, "accepted": 7770}
