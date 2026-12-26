@@ -1,0 +1,6 @@
+Offline SQLite demo | initial 10 | A pays 4 | synthetic units
+stop     recovered  resend    final  payments
+record          10  accepted      6         1
+debit           10  accepted      6         1
+commit           6  retry         6         1
+PASS | A charged once | conflict and insufficient funds rejected
