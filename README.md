@@ -83,3 +83,5 @@ CI05の行照合とバイト照合、およびWCQ-420の通貨別候補境界を
 WCQ-455の配送期限について、時計誤差の確定後に開始を決める条件をLeanと合成列挙で照合した。[検証](research/improvement-runs/20261227-0250-CI05/README.md)
 
 WCQ-494は四段の切捨て上限を厳密算術で検算し、限定した整数倍率のLean補題を確認した。[検証](research/improvement-runs/20261227-0350-CI05/README.md)
+
+WCQ-410で疎・密の三段編集を全走査対照と照合。差分生成の実測と限定Lean宣言を保存した。[検証](research/improvement-runs/20261227-0450-CI05/README.md)
