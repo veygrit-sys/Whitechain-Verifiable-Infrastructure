@@ -1,5 +1,7 @@
 # Whitechain Verifiable Infrastructure
 
+[R6 mainnet expansion and batch SDK](research/verification/wc20-r6/README.md) · [600-ID evidence routing](research/verification/wc20-r6/coverage.tsv). 10,000 linked summaries, 11,100 proof paths, 102,250 same-panel pairs, 1,000 paid receipts and 100 older outputs across separate cohorts. No independent L1 authentication. Joint 20×/90% target unmet in all 66 paired offline SDK trials.
+
 [Round 1 bilingual pitch deck — color PDFs, editable PowerPoint and chart data](pitch/round-1/README.md) · private technical partnership proposal, updated 2026-12-26 JST.
 
 [R5 mainnet corpus, measurements and limits](research/verification/wc20-r5/README.md) · [600-ID coverage](research/verification/wc20-r5/coverage.tsv). 1,000 linked mainnet block summaries, 140 proof-bearing roots across two cohorts, 5,730 within-cohort pairs. No independent L1 finality or joint 20x/90% result.
