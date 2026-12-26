@@ -1,0 +1,32 @@
+--- verify.rs
++++ verify.rs
+@@ -104,12 +104,11 @@
+     r.extend(body);
+     r
+ }
+-use std::rc::Rc;
+-type Cache = HashMap<(Vec<u8>, Vec<u8>), Rc<Vec<u8>>>;
++type Cache = HashMap<(Vec<u8>, Vec<u8>), Vec<u8>>;
+ struct Walk<'a> {
+     old: &'a Cache,
+     new: Cache,
+-    seen: HashMap<Vec<u8>, Rc<Vec<u8>>>,
++    seen: HashMap<Vec<u8>, Vec<u8>>,
+     stream: &'a [u8],
+ }
+ impl Walk<'_> {
+@@ -127,13 +126,7 @@
+         for _ in 0..65 {
+             let label = (space.to_vec(), trail[..d].to_vec());
+             if !self.seen.contains_key(&p) {
+-                let tok = item(&mut self.stream, false);
+-                let old = self.old.get(&label);
+-                let raw = if tok.is_empty() {
+-                    Rc::clone(old.unwrap())
+-                } else {
+-                    Rc::new(restore(tok, old.map(Rc::as_ref)))
+-                };
++                let raw = restore(item(&mut self.stream, false), self.old.get(&label));
+                 assert!(same(&hash(&raw), &p));
+                 self.seen.insert(p.clone(), raw);
+             }
