@@ -2,6 +2,8 @@
 
 Independent research and development of a lightweight, verifiable infrastructure SDK for Whitechain, an Ethereum L2 built on the OP Stack. This project is not an official Whitechain or WhiteBIT product.
 
+[Round 2 evidence and reproduction](research/verification/wc20-r2/README.md) · [All 300 tasks and review boundaries](research/verification/wc20-r2/audit.tsv) · [Lean corrections](research/verification/wc20-r2/Bounds.lean) (2026-12-26). Four archived accounts, all 15 nonempty subsets. Shared packets including request panels saved 20.35% vs separate packets on the four-account set. Independent settlement remains unverified. The migration claim WCC-011 requires per-account preservation or another conservation proof. WCC-039 requires divisibility for individual exact downscaling.
+
 ## Objective
 
 Deliver a reusable Rust/WASM/TypeScript verification SDK and reproducible benchmarks for state proofs, Ethereum settlement, bridge status, wallet recovery and payment reconciliation. The project builds on existing Ethereum research instead of duplicating its source of truth.
