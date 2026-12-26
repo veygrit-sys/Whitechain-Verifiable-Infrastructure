@@ -81,3 +81,5 @@ The [validated recovery run](research/improvement-runs/20261227-0050-CI07/README
 CI05の行照合とバイト照合、およびWCQ-420の通貨別候補境界を再検算した。[2026-12-27の検証](research/improvement-runs/20261227-0150-CI05/README.md)
 
 WCQ-455の配送期限について、時計誤差の確定後に開始を決める条件をLeanと合成列挙で照合した。[検証](research/improvement-runs/20261227-0250-CI05/README.md)
+
+WCQ-494は四段の切捨て上限を厳密算術で検算し、限定した整数倍率のLean補題を確認した。[検証](research/improvement-runs/20261227-0350-CI05/README.md)
