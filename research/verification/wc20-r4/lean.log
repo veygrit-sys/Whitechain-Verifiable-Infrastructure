@@ -1,0 +1,4 @@
+'WC4.restore' depends on axioms: [propext]
+'WC4.mask_refines' depends on axioms: [propext, Quot.sound]
+'WC4.trace' depends on axioms: [propext]
+'WC4.halves' depends on axioms: [propext, Quot.sound]
