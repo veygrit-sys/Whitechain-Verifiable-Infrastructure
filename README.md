@@ -36,6 +36,8 @@ Deliver a reusable Rust/WASM/TypeScript verification SDK and reproducible benchm
 
 ## Research roadmap
 
+[Eight continuous improvement workstreams](research/continuous-improvement.md) · [Status ledger](research/continuous-improvement.tsv). The existing hourly research slot reviews all eight and advances eligible unfinished work. Initial states are based on archived evidence, not a new benchmark. Official-equivalent comparison, stable joint 20×/90% performance, independent finality, full implementation correspondence, dependency reduction, reproducibility and novelty review remain open or limited. New hourly research is offline-only with authorized saved fixtures and synthetic data; no live RPC, paid services, real funds, extra scheduled jobs or public disclosure. Every verified improvement or regression links its evidence and next action.
+
 See [research/ROADMAP.md](research/ROADMAP.md) for priority questions, candidate lemmas, acceptance conditions and the planned 300-question catalog. Candidates are not solved or novel until checked.
 
 - [100 hypotheses/design propositions](research/conjectures.tsv) and [300 associated work packages](research/questions.tsv) (theory, counterexamples, verification).
