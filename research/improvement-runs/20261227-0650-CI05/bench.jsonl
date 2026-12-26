@@ -1,0 +1,6 @@
+{"mode": "base", "count": 90, "nonzero": 7, "ms": 3145.423532, "rss_kib": 7808}
+{"mode": "gcd", "count": 90, "nonzero": 7, "ms": 18.162755, "rss_kib": 7808}
+{"mode": "gcd", "count": 90, "nonzero": 7, "ms": 18.924529, "rss_kib": 7808}
+{"mode": "base", "count": 90, "nonzero": 7, "ms": 3170.760828, "rss_kib": 7808}
+{"mode": "base", "count": 90, "nonzero": 7, "ms": 3153.708095, "rss_kib": 7808}
+{"mode": "gcd", "count": 90, "nonzero": 7, "ms": 19.899682, "rss_kib": 7808}

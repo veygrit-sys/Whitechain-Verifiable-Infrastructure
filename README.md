@@ -87,3 +87,5 @@ WCQ-494は四段の切捨て上限を厳密算術で検算し、限定した整�
 WCQ-410で疎・密の三段編集を全走査対照と照合。差分生成の実測と限定Lean宣言を保存した。[検証](research/improvement-runs/20261227-0450-CI05/README.md)
 
 WCQ-355で途中入金のある二資産費用の判定を比較し、逐次検査と合算による誤判定を分けて記録した。[検証](research/improvement-runs/20261227-0550-CI05/README.md)
+
+WCQ-420で公約数による部分和照合の縮約を比較し、候補棄却の多い条件と公約数1での退行を分けて記録した。[検証](research/improvement-runs/20261227-0650-CI05/README.md)

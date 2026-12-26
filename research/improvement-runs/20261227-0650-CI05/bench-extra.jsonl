@@ -1,0 +1,12 @@
+{"mode": "base", "cohort": "divisible", "count": 7, "nonzero": 7, "ms": 239.221912, "rss_kib": 7808}
+{"mode": "gcd", "cohort": "divisible", "count": 7, "nonzero": 7, "ms": 17.739332, "rss_kib": 7808}
+{"mode": "gcd", "cohort": "divisible", "count": 7, "nonzero": 7, "ms": 17.461823, "rss_kib": 7808}
+{"mode": "base", "cohort": "divisible", "count": 7, "nonzero": 7, "ms": 239.69144, "rss_kib": 7808}
+{"mode": "base", "cohort": "divisible", "count": 7, "nonzero": 7, "ms": 239.409119, "rss_kib": 7808}
+{"mode": "gcd", "cohort": "divisible", "count": 7, "nonzero": 7, "ms": 18.269826, "rss_kib": 7808}
+{"mode": "base", "cohort": "coprime", "count": 10, "nonzero": 3, "ms": 340.051824, "rss_kib": 7808}
+{"mode": "gcd", "cohort": "coprime", "count": 10, "nonzero": 3, "ms": 346.938962, "rss_kib": 7808}
+{"mode": "gcd", "cohort": "coprime", "count": 10, "nonzero": 3, "ms": 352.626025, "rss_kib": 7808}
+{"mode": "base", "cohort": "coprime", "count": 10, "nonzero": 3, "ms": 356.684244, "rss_kib": 7808}
+{"mode": "base", "cohort": "coprime", "count": 10, "nonzero": 3, "ms": 341.693991, "rss_kib": 7808}
+{"mode": "gcd", "cohort": "coprime", "count": 10, "nonzero": 3, "ms": 351.333527, "rss_kib": 7808}
