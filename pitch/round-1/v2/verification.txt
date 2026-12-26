@@ -1,0 +1,5 @@
+22 source Git blob checks: PASS
+EN 36 pages, 960x540, text bounds, key values, rasterization, PPTX ZIP/slide count: PASS
+EN LibreOffice re-export: 36 pages with extractable text: PASS
+JA 36 pages, 960x540, text bounds, key values, rasterization, PPTX ZIP/slide count: PASS
+JA LibreOffice re-export: 36 pages with extractable text: PASS

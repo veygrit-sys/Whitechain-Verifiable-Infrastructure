@@ -1,0 +1,13 @@
+roots 500 prior overlap 14
+contracts 7
+tx in block series 1
+series 2181edaeba1e28f6928835b517977cdcccd6b0c602fa7ce8f39cd61aaebbec32
+roots 19aaa457a278589db73740657715fe0715f1c2d55d2aaf927a04d65477ed7bd6
+mixed c7d2d29bccb8b3cb51c8967ef8430bab4de89f8c6536647754947b556c386547
+outputs ef63acfb4e16f43d5639eb533b976f9241fb432c75226df933566570b2b1ffac
+charges feec0aab7c2c66d06a63e4725554a7135386e7e2a2563630d6ad77008af6c906
+synthetic gaps 2 5000
+synthetic gaps 17 589
+synthetic gaps 101 100
+same-root changes (separate) 420
+related 68

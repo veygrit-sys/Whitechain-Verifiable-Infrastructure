@@ -1,0 +1,187 @@
+{
+  "scope": "Two full saved packets per sample; synchronous SDK decode including Python worker and optional second engine, JSON/process I/O, external equality check excluded, no RPC or packing. Not an optimized native competitor.",
+  "raw": [
+    {
+      "trial": 0,
+      "engine": "python",
+      "ms": 62.46204399999996
+    },
+    {
+      "trial": 0,
+      "engine": "rust",
+      "ms": 71.26691999999997
+    },
+    {
+      "trial": 0,
+      "engine": "wasm",
+      "ms": 218.65568599999995
+    },
+    {
+      "trial": 0,
+      "engine": "simd",
+      "ms": 184.543863
+    },
+    {
+      "trial": 1,
+      "engine": "rust",
+      "ms": 66.18087500000001
+    },
+    {
+      "trial": 1,
+      "engine": "wasm",
+      "ms": 221.1883089999999
+    },
+    {
+      "trial": 1,
+      "engine": "simd",
+      "ms": 179.28429199999982
+    },
+    {
+      "trial": 1,
+      "engine": "python",
+      "ms": 57.99219700000003
+    },
+    {
+      "trial": 2,
+      "engine": "wasm",
+      "ms": 164.93185100000005
+    },
+    {
+      "trial": 2,
+      "engine": "simd",
+      "ms": 183.65401199999997
+    },
+    {
+      "trial": 2,
+      "engine": "python",
+      "ms": 59.14128000000005
+    },
+    {
+      "trial": 2,
+      "engine": "rust",
+      "ms": 62.07213900000011
+    },
+    {
+      "trial": 3,
+      "engine": "simd",
+      "ms": 183.96254599999997
+    },
+    {
+      "trial": 3,
+      "engine": "python",
+      "ms": 58.390844000000016
+    },
+    {
+      "trial": 3,
+      "engine": "rust",
+      "ms": 62.66794699999991
+    },
+    {
+      "trial": 3,
+      "engine": "wasm",
+      "ms": 182.56599900000015
+    },
+    {
+      "trial": 4,
+      "engine": "python",
+      "ms": 60.22991499999989
+    },
+    {
+      "trial": 4,
+      "engine": "rust",
+      "ms": 63.48471100000006
+    },
+    {
+      "trial": 4,
+      "engine": "wasm",
+      "ms": 165.74979600000006
+    },
+    {
+      "trial": 4,
+      "engine": "simd",
+      "ms": 173.46488499999987
+    },
+    {
+      "trial": 5,
+      "engine": "rust",
+      "ms": 64.6944440000002
+    },
+    {
+      "trial": 5,
+      "engine": "wasm",
+      "ms": 165.57447600000023
+    },
+    {
+      "trial": 5,
+      "engine": "simd",
+      "ms": 171.49383999999964
+    },
+    {
+      "trial": 5,
+      "engine": "python",
+      "ms": 59.762714999999844
+    },
+    {
+      "trial": 6,
+      "engine": "wasm",
+      "ms": 170.1442219999999
+    },
+    {
+      "trial": 6,
+      "engine": "simd",
+      "ms": 174.9775050000003
+    },
+    {
+      "trial": 6,
+      "engine": "python",
+      "ms": 56.604601999999886
+    },
+    {
+      "trial": 6,
+      "engine": "rust",
+      "ms": 67.12555100000009
+    },
+    {
+      "trial": 7,
+      "engine": "simd",
+      "ms": 185.96398099999988
+    },
+    {
+      "trial": 7,
+      "engine": "python",
+      "ms": 77.400439
+    },
+    {
+      "trial": 7,
+      "engine": "rust",
+      "ms": 65.47433300000012
+    },
+    {
+      "trial": 7,
+      "engine": "wasm",
+      "ms": 210.1704709999999
+    }
+  ],
+  "summary": [
+    {
+      "engine": "python",
+      "p50_ms": 59.45199749999995,
+      "p95_ms": 77.400439
+    },
+    {
+      "engine": "rust",
+      "p50_ms": 65.08438850000016,
+      "p95_ms": 71.26691999999997
+    },
+    {
+      "engine": "wasm",
+      "p50_ms": 176.35511050000002,
+      "p95_ms": 221.1883089999999
+    },
+    {
+      "engine": "simd",
+      "p50_ms": 181.4691519999999,
+      "p95_ms": 185.96398099999988
+    }
+  ]
+}

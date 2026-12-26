@@ -1,0 +1,7 @@
+mixed 50 75032 c7d2d29bccb8b3cb51c8967ef8430bab4de89f8c6536647754947b556c386547
+distinct 50 50
+individual [14, 3, 16, 50, 2, 1]
+pairs changed full delta reduction nonimproved 1225 1225 13155530 1899909 0.8555809610103128 0
+fast/target/release/reader exact
+fast/w-simd128.wasm exact
+fast/w+simd128.wasm exact
