@@ -1,0 +1,21 @@
+{
+  "counts": {
+    "conditions": 32400,
+    "adaptive": 2724,
+    "fixed": 713,
+    "adaptive_only": 2011,
+    "wrongly_rejected_by_independent_total": 1757
+  },
+  "examples": {
+    "separation": [
+      -2,
+      -1,
+      -2,
+      -1,
+      1,
+      1,
+      0,
+      0
+    ]
+  }
+}
