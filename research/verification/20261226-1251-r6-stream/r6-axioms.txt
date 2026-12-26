@@ -1,0 +1,12 @@
+'WC6.reserve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WC6.zeroTooMuch' depends on axioms: [propext, Quot.sound]
+'WC6.count' depends on axioms: [propext, Quot.sound]
+'WC6.gap' depends on axioms: [propext, Quot.sound]
+'WC6.links' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WC6.ordered' depends on axioms: [propext]
+'WC6.panelCounts' does not depend on any axioms
+'WC6.joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WC6.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WC6.chunk' depends on axioms: [propext, Quot.sound]
+'WC6.pointwise' depends on axioms: [Quot.sound]
+'WC6.total' depends on axioms: [propext, Quot.sound]
