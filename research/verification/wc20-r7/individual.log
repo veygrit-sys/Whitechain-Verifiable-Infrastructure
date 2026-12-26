@@ -1,0 +1,45 @@
+'WC7.q301' does not depend on any axioms
+'WC7.q302' does not depend on any axioms
+'WC7.q303' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WC7.q304' does not depend on any axioms
+'WC7.q306' depends on axioms: [propext, Quot.sound]
+'WC7.q309' does not depend on any axioms
+'WC7.q337' does not depend on any axioms
+'WC7.q338' does not depend on any axioms
+'WC7.q346' does not depend on any axioms
+'WC7.q347' does not depend on any axioms
+'WC7.q348' does not depend on any axioms
+'WC7.q349' does not depend on any axioms
+'WC7.q351' does not depend on any axioms
+'WC7.q353' depends on axioms: [propext, Quot.sound]
+'WC7.q356' depends on axioms: [propext, Quot.sound]
+'WC7.q357' depends on axioms: [propext, Quot.sound]
+'WC7.q358' depends on axioms: [propext, Quot.sound]
+'WC7.q476' does not depend on any axioms
+'WC7.q477' does not depend on any axioms
+'WC7.q478' does not depend on any axioms
+'WC7.q479' does not depend on any axioms
+'WC7.q481' does not depend on any axioms
+'WC7.q482' does not depend on any axioms
+'WC7.q483' does not depend on any axioms
+'WC7.q487' does not depend on any axioms
+'WC7.q566' does not depend on any axioms
+'WC7.q567' does not depend on any axioms
+'WC7.q568' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WC7.q571' does not depend on any axioms
+'WC7.q572' does not depend on any axioms
+'WC7.q573' depends on axioms: [propext]
+'WC7.q574' does not depend on any axioms
+'WC7.q576' does not depend on any axioms
+'WC7.q577' depends on axioms: [propext]
+'WC7.q578' does not depend on any axioms
+'WC7.q581' does not depend on any axioms
+'WC7.q582' does not depend on any axioms
+'WC7.q586' does not depend on any axioms
+'WC7.q587' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WC7.q588' depends on axioms: [propext, Quot.sound]
+'WC7.q589' does not depend on any axioms
+'WC7.q594' depends on axioms: [propext, Quot.sound]
+'WC7.q596' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WC7.q597' depends on axioms: [propext, Quot.sound]
+'WC7.q598' depends on axioms: [propext, Quot.sound]
