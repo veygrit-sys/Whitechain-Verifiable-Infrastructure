@@ -1,0 +1,7 @@
+'WC2.single' depends on axioms: [propext]
+'WC2.merge' depends on axioms: [propext]
+'WC2.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WC2.clocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WC2.chunks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WC2.orderMatters' does not depend on any axioms
+'WC2.leastGroups' depends on axioms: [propext, Classical.choice, Quot.sound]
