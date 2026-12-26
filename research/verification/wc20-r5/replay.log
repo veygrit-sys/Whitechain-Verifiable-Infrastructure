@@ -1,0 +1,7 @@
+capacity,logical,miss,full_packet_bytes,simulation_s 1 1000000 992816 4406784494 1.235581146000186
+capacity,logical,miss,full_packet_bytes,simulation_s 16 1000000 885043 3928415906 1.2302739650003787
+capacity,logical,miss,full_packet_bytes,simulation_s 140 1000000 140 621414 1.0086906810001892
+warm 2500 changed 1207 fallback 0
+lost 2500 changed 1207 fallback 2500
+wrongRoot 2500 changed 1207 fallback 2500
+truncated 2500 changed 1207 fallback 2500
