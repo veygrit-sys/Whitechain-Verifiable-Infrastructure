@@ -1,6 +1,6 @@
 # Whitechain | Verifiable Infrastructure — Round 1
 
-**Latest: [36-page bilingual v2 — R6 evidence, color PDF, editable originals and CSV](v2/README.md).** The 18-page edition below is historical.
+**Latest: [36-page bilingual v3 — R6 evidence, color PDF, editable originals and CSV](v3/README.md).** The 18-page edition below is historical.
 Private technical partnership proposal by Husky LLC / Husky合同会社. 2026-12-26 JST. Independent, not official Whitechain / WhiteBIT software.
 
 ## Deliverables / 納品物
