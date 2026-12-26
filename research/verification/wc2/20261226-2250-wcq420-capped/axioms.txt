@@ -1,0 +1,1 @@
+'capTogether' depends on axioms: [propext, Quot.sound]
