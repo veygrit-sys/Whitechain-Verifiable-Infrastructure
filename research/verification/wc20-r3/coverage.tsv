@@ -1,0 +1,301 @@
+id	parent	kind	related_evidence_only	resolution
+WCQ-001	WCC-001	theory	see R2	no full promotion
+WCQ-002	WCC-001	counterexample	see R2	no full promotion
+WCQ-003	WCC-001	verification	see R2	no full promotion
+WCQ-004	WCC-002	theory	see R2	no full promotion
+WCQ-005	WCC-002	counterexample	see R2	no full promotion
+WCQ-006	WCC-002	verification	see R2	no full promotion
+WCQ-007	WCC-003	theory	see R2	no full promotion
+WCQ-008	WCC-003	counterexample	see R2	no full promotion
+WCQ-009	WCC-003	verification	see R2	no full promotion
+WCQ-010	WCC-004	theory	see R2	no full promotion
+WCQ-011	WCC-004	counterexample	see R2	no full promotion
+WCQ-012	WCC-004	verification	see R2	no full promotion
+WCQ-013	WCC-005	theory	see R2	no full promotion
+WCQ-014	WCC-005	counterexample	see R2	no full promotion
+WCQ-015	WCC-005	verification	see R2	no full promotion
+WCQ-016	WCC-006	theory	stale:height only	no full promotion
+WCQ-017	WCC-006	counterexample	stale:height only	no full promotion
+WCQ-018	WCC-006	verification	stale:height only	no full promotion
+WCQ-019	WCC-007	theory	stale:height only	no full promotion
+WCQ-020	WCC-007	counterexample	stale:height only	no full promotion
+WCQ-021	WCC-007	verification	stale:height only	no full promotion
+WCQ-022	WCC-008	theory	see R2	no full promotion
+WCQ-023	WCC-008	counterexample	see R2	no full promotion
+WCQ-024	WCC-008	verification	see R2	no full promotion
+WCQ-025	WCC-009	theory	see R2	no full promotion
+WCQ-026	WCC-009	counterexample	see R2	no full promotion
+WCQ-027	WCC-009	verification	see R2	no full promotion
+WCQ-028	WCC-010	theory	stale:height only	no full promotion
+WCQ-029	WCC-010	counterexample	stale:height only	no full promotion
+WCQ-030	WCC-010	verification	stale:height only	no full promotion
+WCQ-031	WCC-011	theory	migration:conditional	no full promotion
+WCQ-032	WCC-011	counterexample	migration:conditional	no full promotion
+WCQ-033	WCC-011	verification	migration:conditional	no full promotion
+WCQ-034	WCC-012	theory	see R2	no full promotion
+WCQ-035	WCC-012	counterexample	see R2	no full promotion
+WCQ-036	WCC-012	verification	see R2	no full promotion
+WCQ-037	WCC-013	theory	see R2	no full promotion
+WCQ-038	WCC-013	counterexample	see R2	no full promotion
+WCQ-039	WCC-013	verification	see R2	no full promotion
+WCQ-040	WCC-014	theory	see R2	no full promotion
+WCQ-041	WCC-014	counterexample	see R2	no full promotion
+WCQ-042	WCC-014	verification	see R2	no full promotion
+WCQ-043	WCC-015	theory	migration:conditional	no full promotion
+WCQ-044	WCC-015	counterexample	migration:conditional	no full promotion
+WCQ-045	WCC-015	verification	migration:conditional	no full promotion
+WCQ-046	WCC-016	theory	see R2	no full promotion
+WCQ-047	WCC-016	counterexample	see R2	no full promotion
+WCQ-048	WCC-016	verification	see R2	no full promotion
+WCQ-049	WCC-017	theory	see R2	no full promotion
+WCQ-050	WCC-017	counterexample	see R2	no full promotion
+WCQ-051	WCC-017	verification	see R2	no full promotion
+WCQ-052	WCC-018	theory	see R2	no full promotion
+WCQ-053	WCC-018	counterexample	see R2	no full promotion
+WCQ-054	WCC-018	verification	see R2	no full promotion
+WCQ-055	WCC-019	theory	see R2	no full promotion
+WCQ-056	WCC-019	counterexample	see R2	no full promotion
+WCQ-057	WCC-019	verification	see R2	no full promotion
+WCQ-058	WCC-020	theory	see R2	no full promotion
+WCQ-059	WCC-020	counterexample	see R2	no full promotion
+WCQ-060	WCC-020	verification	see R2	no full promotion
+WCQ-061	WCC-021	theory	see R2	no full promotion
+WCQ-062	WCC-021	counterexample	see R2	no full promotion
+WCQ-063	WCC-021	verification	see R2	no full promotion
+WCQ-064	WCC-022	theory	delta:fixed root	no full promotion
+WCQ-065	WCC-022	counterexample	delta:fixed root	no full promotion
+WCQ-066	WCC-022	verification	delta:fixed root	no full promotion
+WCQ-067	WCC-023	theory	see R2	no full promotion
+WCQ-068	WCC-023	counterexample	see R2	no full promotion
+WCQ-069	WCC-023	verification	see R2	no full promotion
+WCQ-070	WCC-024	theory	delta:fixed root	no full promotion
+WCQ-071	WCC-024	counterexample	delta:fixed root	no full promotion
+WCQ-072	WCC-024	verification	delta:fixed root	no full promotion
+WCQ-073	WCC-025	theory	timing:decoder only	no full promotion
+WCQ-074	WCC-025	counterexample	timing:decoder only	no full promotion
+WCQ-075	WCC-025	verification	timing:decoder only	no full promotion
+WCQ-076	WCC-026	theory	simd:byte equality only	no full promotion
+WCQ-077	WCC-026	counterexample	simd:byte equality only	no full promotion
+WCQ-078	WCC-026	verification	simd:byte equality only	no full promotion
+WCQ-079	WCC-027	theory	delta:fixed root	no full promotion
+WCQ-080	WCC-027	counterexample	delta:fixed root	no full promotion
+WCQ-081	WCC-027	verification	delta:fixed root	no full promotion
+WCQ-082	WCC-028	theory	see R2	no full promotion
+WCQ-083	WCC-028	counterexample	see R2	no full promotion
+WCQ-084	WCC-028	verification	see R2	no full promotion
+WCQ-085	WCC-029	theory	delta:fixed root	no full promotion
+WCQ-086	WCC-029	counterexample	delta:fixed root	no full promotion
+WCQ-087	WCC-029	verification	delta:fixed root	no full promotion
+WCQ-088	WCC-030	theory	see R2	no full promotion
+WCQ-089	WCC-030	counterexample	see R2	no full promotion
+WCQ-090	WCC-030	verification	see R2	no full promotion
+WCQ-091	WCC-031	theory	delta:fixed root	no full promotion
+WCQ-092	WCC-031	counterexample	delta:fixed root	no full promotion
+WCQ-093	WCC-031	verification	delta:fixed root	no full promotion
+WCQ-094	WCC-032	theory	see R2	no full promotion
+WCQ-095	WCC-032	counterexample	see R2	no full promotion
+WCQ-096	WCC-032	verification	see R2	no full promotion
+WCQ-097	WCC-033	theory	see R2	no full promotion
+WCQ-098	WCC-033	counterexample	see R2	no full promotion
+WCQ-099	WCC-033	verification	see R2	no full promotion
+WCQ-100	WCC-034	theory	delta:fixed root	no full promotion
+WCQ-101	WCC-034	counterexample	delta:fixed root	no full promotion
+WCQ-102	WCC-034	verification	delta:fixed root	no full promotion
+WCQ-103	WCC-035	theory	delta:fixed root	no full promotion
+WCQ-104	WCC-035	counterexample	delta:fixed root	no full promotion
+WCQ-105	WCC-035	verification	delta:fixed root	no full promotion
+WCQ-106	WCC-036	theory	pending:single accounting step	no full promotion
+WCQ-107	WCC-036	counterexample	pending:single accounting step	no full promotion
+WCQ-108	WCC-036	verification	pending:single accounting step	no full promotion
+WCQ-109	WCC-037	theory	see R2	no full promotion
+WCQ-110	WCC-037	counterexample	see R2	no full promotion
+WCQ-111	WCC-037	verification	see R2	no full promotion
+WCQ-112	WCC-038	theory	see R2	no full promotion
+WCQ-113	WCC-038	counterexample	see R2	no full promotion
+WCQ-114	WCC-038	verification	see R2	no full promotion
+WCQ-115	WCC-039	theory	see R2	no full promotion
+WCQ-116	WCC-039	counterexample	see R2	no full promotion
+WCQ-117	WCC-039	verification	see R2	no full promotion
+WCQ-118	WCC-040	theory	pending:single accounting step	no full promotion
+WCQ-119	WCC-040	counterexample	pending:single accounting step	no full promotion
+WCQ-120	WCC-040	verification	pending:single accounting step	no full promotion
+WCQ-121	WCC-041	theory	saved game metadata only	no full promotion
+WCQ-122	WCC-041	counterexample	saved game metadata only	no full promotion
+WCQ-123	WCC-041	verification	saved game metadata only	no full promotion
+WCQ-124	WCC-042	theory	saved game metadata only	no full promotion
+WCQ-125	WCC-042	counterexample	saved game metadata only	no full promotion
+WCQ-126	WCC-042	verification	saved game metadata only	no full promotion
+WCQ-127	WCC-043	theory	saved game metadata only	no full promotion
+WCQ-128	WCC-043	counterexample	saved game metadata only	no full promotion
+WCQ-129	WCC-043	verification	saved game metadata only	no full promotion
+WCQ-130	WCC-044	theory	saved game metadata only	no full promotion
+WCQ-131	WCC-044	counterexample	saved game metadata only	no full promotion
+WCQ-132	WCC-044	verification	saved game metadata only	no full promotion
+WCQ-133	WCC-045	theory	saved game metadata only	no full promotion
+WCQ-134	WCC-045	counterexample	saved game metadata only	no full promotion
+WCQ-135	WCC-045	verification	saved game metadata only	no full promotion
+WCQ-136	WCC-046	theory	refine:serialized and busy	no full promotion
+WCQ-137	WCC-046	counterexample	refine:serialized and busy	no full promotion
+WCQ-138	WCC-046	verification	refine:serialized and busy	no full promotion
+WCQ-139	WCC-047	theory	refine:serialized and busy	no full promotion
+WCQ-140	WCC-047	counterexample	refine:serialized and busy	no full promotion
+WCQ-141	WCC-047	verification	refine:serialized and busy	no full promotion
+WCQ-142	WCC-048	theory	refine:serialized and busy	no full promotion
+WCQ-143	WCC-048	counterexample	refine:serialized and busy	no full promotion
+WCQ-144	WCC-048	verification	refine:serialized and busy	no full promotion
+WCQ-145	WCC-049	theory	refine:serialized and busy	no full promotion
+WCQ-146	WCC-049	counterexample	refine:serialized and busy	no full promotion
+WCQ-147	WCC-049	verification	refine:serialized and busy	no full promotion
+WCQ-148	WCC-050	theory	see R2	no full promotion
+WCQ-149	WCC-050	counterexample	see R2	no full promotion
+WCQ-150	WCC-050	verification	see R2	no full promotion
+WCQ-151	WCC-051	theory	see R2	no full promotion
+WCQ-152	WCC-051	counterexample	see R2	no full promotion
+WCQ-153	WCC-051	verification	see R2	no full promotion
+WCQ-154	WCC-052	theory	refine:serialized and busy	no full promotion
+WCQ-155	WCC-052	counterexample	refine:serialized and busy	no full promotion
+WCQ-156	WCC-052	verification	refine:serialized and busy	no full promotion
+WCQ-157	WCC-053	theory	see R2	no full promotion
+WCQ-158	WCC-053	counterexample	see R2	no full promotion
+WCQ-159	WCC-053	verification	see R2	no full promotion
+WCQ-160	WCC-054	theory	see R2	no full promotion
+WCQ-161	WCC-054	counterexample	see R2	no full promotion
+WCQ-162	WCC-054	verification	see R2	no full promotion
+WCQ-163	WCC-055	theory	see R2	no full promotion
+WCQ-164	WCC-055	counterexample	see R2	no full promotion
+WCQ-165	WCC-055	verification	see R2	no full promotion
+WCQ-166	WCC-056	theory	see R2	no full promotion
+WCQ-167	WCC-056	counterexample	see R2	no full promotion
+WCQ-168	WCC-056	verification	see R2	no full promotion
+WCQ-169	WCC-057	theory	see R2	no full promotion
+WCQ-170	WCC-057	counterexample	see R2	no full promotion
+WCQ-171	WCC-057	verification	see R2	no full promotion
+WCQ-172	WCC-058	theory	see R2	no full promotion
+WCQ-173	WCC-058	counterexample	see R2	no full promotion
+WCQ-174	WCC-058	verification	see R2	no full promotion
+WCQ-175	WCC-059	theory	see R2	no full promotion
+WCQ-176	WCC-059	counterexample	see R2	no full promotion
+WCQ-177	WCC-059	verification	see R2	no full promotion
+WCQ-178	WCC-060	theory	see R2	no full promotion
+WCQ-179	WCC-060	counterexample	see R2	no full promotion
+WCQ-180	WCC-060	verification	see R2	no full promotion
+WCQ-181	WCC-061	theory	see R2	no full promotion
+WCQ-182	WCC-061	counterexample	see R2	no full promotion
+WCQ-183	WCC-061	verification	see R2	no full promotion
+WCQ-184	WCC-062	theory	see R2	no full promotion
+WCQ-185	WCC-062	counterexample	see R2	no full promotion
+WCQ-186	WCC-062	verification	see R2	no full promotion
+WCQ-187	WCC-063	theory	see R2	no full promotion
+WCQ-188	WCC-063	counterexample	see R2	no full promotion
+WCQ-189	WCC-063	verification	see R2	no full promotion
+WCQ-190	WCC-064	theory	refine:serialized and busy	no full promotion
+WCQ-191	WCC-064	counterexample	refine:serialized and busy	no full promotion
+WCQ-192	WCC-064	verification	refine:serialized and busy	no full promotion
+WCQ-193	WCC-065	theory	see R2	no full promotion
+WCQ-194	WCC-065	counterexample	see R2	no full promotion
+WCQ-195	WCC-065	verification	see R2	no full promotion
+WCQ-196	WCC-066	theory	see R2	no full promotion
+WCQ-197	WCC-066	counterexample	see R2	no full promotion
+WCQ-198	WCC-066	verification	see R2	no full promotion
+WCQ-199	WCC-067	theory	see R2	no full promotion
+WCQ-200	WCC-067	counterexample	see R2	no full promotion
+WCQ-201	WCC-067	verification	see R2	no full promotion
+WCQ-202	WCC-068	theory	see R2	no full promotion
+WCQ-203	WCC-068	counterexample	see R2	no full promotion
+WCQ-204	WCC-068	verification	see R2	no full promotion
+WCQ-205	WCC-069	theory	see R2	no full promotion
+WCQ-206	WCC-069	counterexample	see R2	no full promotion
+WCQ-207	WCC-069	verification	see R2	no full promotion
+WCQ-208	WCC-070	theory	see R2	no full promotion
+WCQ-209	WCC-070	counterexample	see R2	no full promotion
+WCQ-210	WCC-070	verification	see R2	no full promotion
+WCQ-211	WCC-071	theory	see R2	no full promotion
+WCQ-212	WCC-071	counterexample	see R2	no full promotion
+WCQ-213	WCC-071	verification	see R2	no full promotion
+WCQ-214	WCC-072	theory	see R2	no full promotion
+WCQ-215	WCC-072	counterexample	see R2	no full promotion
+WCQ-216	WCC-072	verification	see R2	no full promotion
+WCQ-217	WCC-073	theory	see R2	no full promotion
+WCQ-218	WCC-073	counterexample	see R2	no full promotion
+WCQ-219	WCC-073	verification	see R2	no full promotion
+WCQ-220	WCC-074	theory	see R2	no full promotion
+WCQ-221	WCC-074	counterexample	see R2	no full promotion
+WCQ-222	WCC-074	verification	see R2	no full promotion
+WCQ-223	WCC-075	theory	see R2	no full promotion
+WCQ-224	WCC-075	counterexample	see R2	no full promotion
+WCQ-225	WCC-075	verification	see R2	no full promotion
+WCQ-226	WCC-076	theory	see R2	no full promotion
+WCQ-227	WCC-076	counterexample	see R2	no full promotion
+WCQ-228	WCC-076	verification	see R2	no full promotion
+WCQ-229	WCC-077	theory	see R2	no full promotion
+WCQ-230	WCC-077	counterexample	see R2	no full promotion
+WCQ-231	WCC-077	verification	see R2	no full promotion
+WCQ-232	WCC-078	theory	see R2	no full promotion
+WCQ-233	WCC-078	counterexample	see R2	no full promotion
+WCQ-234	WCC-078	verification	see R2	no full promotion
+WCQ-235	WCC-079	theory	see R2	no full promotion
+WCQ-236	WCC-079	counterexample	see R2	no full promotion
+WCQ-237	WCC-079	verification	see R2	no full promotion
+WCQ-238	WCC-080	theory	see R2	no full promotion
+WCQ-239	WCC-080	counterexample	see R2	no full promotion
+WCQ-240	WCC-080	verification	see R2	no full promotion
+WCQ-241	WCC-081	theory	stale:height only	no full promotion
+WCQ-242	WCC-081	counterexample	stale:height only	no full promotion
+WCQ-243	WCC-081	verification	stale:height only	no full promotion
+WCQ-244	WCC-082	theory	see R2	no full promotion
+WCQ-245	WCC-082	counterexample	see R2	no full promotion
+WCQ-246	WCC-082	verification	see R2	no full promotion
+WCQ-247	WCC-083	theory	see R2	no full promotion
+WCQ-248	WCC-083	counterexample	see R2	no full promotion
+WCQ-249	WCC-083	verification	see R2	no full promotion
+WCQ-250	WCC-084	theory	stale:height only	no full promotion
+WCQ-251	WCC-084	counterexample	stale:height only	no full promotion
+WCQ-252	WCC-084	verification	stale:height only	no full promotion
+WCQ-253	WCC-085	theory	see R2	no full promotion
+WCQ-254	WCC-085	counterexample	see R2	no full promotion
+WCQ-255	WCC-085	verification	see R2	no full promotion
+WCQ-256	WCC-086	theory	refine:serialized and busy	no full promotion
+WCQ-257	WCC-086	counterexample	refine:serialized and busy	no full promotion
+WCQ-258	WCC-086	verification	refine:serialized and busy	no full promotion
+WCQ-259	WCC-087	theory	refine:serialized and busy	no full promotion
+WCQ-260	WCC-087	counterexample	refine:serialized and busy	no full promotion
+WCQ-261	WCC-087	verification	refine:serialized and busy	no full promotion
+WCQ-262	WCC-088	theory	see R2	no full promotion
+WCQ-263	WCC-088	counterexample	see R2	no full promotion
+WCQ-264	WCC-088	verification	see R2	no full promotion
+WCQ-265	WCC-089	theory	see R2	no full promotion
+WCQ-266	WCC-089	counterexample	see R2	no full promotion
+WCQ-267	WCC-089	verification	see R2	no full promotion
+WCQ-268	WCC-090	theory	see R2	no full promotion
+WCQ-269	WCC-090	counterexample	see R2	no full promotion
+WCQ-270	WCC-090	verification	see R2	no full promotion
+WCQ-271	WCC-091	theory	see R2	no full promotion
+WCQ-272	WCC-091	counterexample	see R2	no full promotion
+WCQ-273	WCC-091	verification	see R2	no full promotion
+WCQ-274	WCC-092	theory	simd:byte equality only	no full promotion
+WCQ-275	WCC-092	counterexample	simd:byte equality only	no full promotion
+WCQ-276	WCC-092	verification	simd:byte equality only	no full promotion
+WCQ-277	WCC-093	theory	simd:byte equality only	no full promotion
+WCQ-278	WCC-093	counterexample	simd:byte equality only	no full promotion
+WCQ-279	WCC-093	verification	simd:byte equality only	no full promotion
+WCQ-280	WCC-094	theory	see R2	no full promotion
+WCQ-281	WCC-094	counterexample	see R2	no full promotion
+WCQ-282	WCC-094	verification	see R2	no full promotion
+WCQ-283	WCC-095	theory	timing:decoder only	no full promotion
+WCQ-284	WCC-095	counterexample	timing:decoder only	no full promotion
+WCQ-285	WCC-095	verification	timing:decoder only	no full promotion
+WCQ-286	WCC-096	theory	refine:serialized and busy	no full promotion
+WCQ-287	WCC-096	counterexample	refine:serialized and busy	no full promotion
+WCQ-288	WCC-096	verification	refine:serialized and busy	no full promotion
+WCQ-289	WCC-097	theory	see R2	no full promotion
+WCQ-290	WCC-097	counterexample	see R2	no full promotion
+WCQ-291	WCC-097	verification	see R2	no full promotion
+WCQ-292	WCC-098	theory	refine:serialized and busy	no full promotion
+WCQ-293	WCC-098	counterexample	refine:serialized and busy	no full promotion
+WCQ-294	WCC-098	verification	refine:serialized and busy	no full promotion
+WCQ-295	WCC-099	theory	stale:height only	no full promotion
+WCQ-296	WCC-099	counterexample	stale:height only	no full promotion
+WCQ-297	WCC-099	verification	stale:height only	no full promotion
+WCQ-298	WCC-100	theory	see R2	no full promotion
+WCQ-299	WCC-100	counterexample	see R2	no full promotion
+WCQ-300	WCC-100	verification	see R2	no full promotion
