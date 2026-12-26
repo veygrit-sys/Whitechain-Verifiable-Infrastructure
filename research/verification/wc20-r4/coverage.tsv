@@ -1,0 +1,301 @@
+id	parent	kind	R4_related_scope	admission
+WCQ-001	WCC-001	theory	archived outputs, no independent root	no promotion
+WCQ-002	WCC-001	counterexample	archived outputs, no independent root	no promotion
+WCQ-003	WCC-001	verification	archived outputs, no independent root	no promotion
+WCQ-004	WCC-002	theory	fixed absent address	no promotion
+WCQ-005	WCC-002	counterexample	fixed absent address	no promotion
+WCQ-006	WCC-002	verification	fixed absent address	no promotion
+WCQ-007	WCC-003	theory	7 storage keys	no promotion
+WCQ-008	WCC-003	counterexample	7 storage keys	no promotion
+WCQ-009	WCC-003	verification	7 storage keys	no promotion
+WCQ-010	WCC-004	theory	prior records only	no promotion
+WCQ-011	WCC-004	counterexample	prior records only	no promotion
+WCQ-012	WCC-004	verification	prior records only	no promotion
+WCQ-013	WCC-005	theory	bounded profile only	no promotion
+WCQ-014	WCC-005	counterexample	bounded profile only	no promotion
+WCQ-015	WCC-005	verification	bounded profile only	no promotion
+WCQ-016	WCC-006	theory	prior records only	no promotion
+WCQ-017	WCC-006	counterexample	prior records only	no promotion
+WCQ-018	WCC-006	verification	prior records only	no promotion
+WCQ-019	WCC-007	theory	prior records only	no promotion
+WCQ-020	WCC-007	counterexample	prior records only	no promotion
+WCQ-021	WCC-007	verification	prior records only	no promotion
+WCQ-022	WCC-008	theory	prior records only	no promotion
+WCQ-023	WCC-008	counterexample	prior records only	no promotion
+WCQ-024	WCC-008	verification	prior records only	no promotion
+WCQ-025	WCC-009	theory	prior records only	no promotion
+WCQ-026	WCC-009	counterexample	prior records only	no promotion
+WCQ-027	WCC-009	verification	prior records only	no promotion
+WCQ-028	WCC-010	theory	prior records only	no promotion
+WCQ-029	WCC-010	counterexample	prior records only	no promotion
+WCQ-030	WCC-010	verification	prior records only	no promotion
+WCQ-031	WCC-011	theory	prior records only	no promotion
+WCQ-032	WCC-011	counterexample	prior records only	no promotion
+WCQ-033	WCC-011	verification	prior records only	no promotion
+WCQ-034	WCC-012	theory	prior records only	no promotion
+WCQ-035	WCC-012	counterexample	prior records only	no promotion
+WCQ-036	WCC-012	verification	prior records only	no promotion
+WCQ-037	WCC-013	theory	prior records only	no promotion
+WCQ-038	WCC-013	counterexample	prior records only	no promotion
+WCQ-039	WCC-013	verification	prior records only	no promotion
+WCQ-040	WCC-014	theory	prior records only	no promotion
+WCQ-041	WCC-014	counterexample	prior records only	no promotion
+WCQ-042	WCC-014	verification	prior records only	no promotion
+WCQ-043	WCC-015	theory	prior records only	no promotion
+WCQ-044	WCC-015	counterexample	prior records only	no promotion
+WCQ-045	WCC-015	verification	prior records only	no promotion
+WCQ-046	WCC-016	theory	prior records only	no promotion
+WCQ-047	WCC-016	counterexample	prior records only	no promotion
+WCQ-048	WCC-016	verification	prior records only	no promotion
+WCQ-049	WCC-017	theory	prior records only	no promotion
+WCQ-050	WCC-017	counterexample	prior records only	no promotion
+WCQ-051	WCC-017	verification	prior records only	no promotion
+WCQ-052	WCC-018	theory	prior records only	no promotion
+WCQ-053	WCC-018	counterexample	prior records only	no promotion
+WCQ-054	WCC-018	verification	prior records only	no promotion
+WCQ-055	WCC-019	theory	prior records only	no promotion
+WCQ-056	WCC-019	counterexample	prior records only	no promotion
+WCQ-057	WCC-019	verification	prior records only	no promotion
+WCQ-058	WCC-020	theory	prior records only	no promotion
+WCQ-059	WCC-020	counterexample	prior records only	no promotion
+WCQ-060	WCC-020	verification	prior records only	no promotion
+WCQ-061	WCC-021	theory	unique pointer lookup	no promotion
+WCQ-062	WCC-021	counterexample	unique pointer lookup	no promotion
+WCQ-063	WCC-021	verification	unique pointer lookup	no promotion
+WCQ-064	WCC-022	theory	prior records only	no promotion
+WCQ-065	WCC-022	counterexample	prior records only	no promotion
+WCQ-066	WCC-022	verification	prior records only	no promotion
+WCQ-067	WCC-023	theory	prior records only	no promotion
+WCQ-068	WCC-023	counterexample	prior records only	no promotion
+WCQ-069	WCC-023	verification	prior records only	no promotion
+WCQ-070	WCC-024	theory	prior records only	no promotion
+WCQ-071	WCC-024	counterexample	prior records only	no promotion
+WCQ-072	WCC-024	verification	prior records only	no promotion
+WCQ-073	WCC-025	theory	prior records only	no promotion
+WCQ-074	WCC-025	counterexample	prior records only	no promotion
+WCQ-075	WCC-025	verification	prior records only	no promotion
+WCQ-076	WCC-026	theory	two 128-bit equality lemma	no promotion
+WCQ-077	WCC-026	counterexample	two 128-bit equality lemma	no promotion
+WCQ-078	WCC-026	verification	two 128-bit equality lemma	no promotion
+WCQ-079	WCC-027	theory	answer equality on 1953 pairs	no promotion
+WCQ-080	WCC-027	counterexample	answer equality on 1953 pairs	no promotion
+WCQ-081	WCC-027	verification	answer equality on 1953 pairs	no promotion
+WCQ-082	WCC-028	theory	prior records only	no promotion
+WCQ-083	WCC-028	counterexample	prior records only	no promotion
+WCQ-084	WCC-028	verification	prior records only	no promotion
+WCQ-085	WCC-029	theory	complete prior cache	no promotion
+WCQ-086	WCC-029	counterexample	complete prior cache	no promotion
+WCQ-087	WCC-029	verification	complete prior cache	no promotion
+WCQ-088	WCC-030	theory	prior records only	no promotion
+WCQ-089	WCC-030	counterexample	prior records only	no promotion
+WCQ-090	WCC-030	verification	prior records only	no promotion
+WCQ-091	WCC-031	theory	1953 distinct-root pairs, conditional patch theorem	no promotion
+WCQ-092	WCC-031	counterexample	1953 distinct-root pairs, conditional patch theorem	no promotion
+WCQ-093	WCC-031	verification	1953 distinct-root pairs, conditional patch theorem	no promotion
+WCQ-094	WCC-032	theory	prior records only	no promotion
+WCQ-095	WCC-032	counterexample	prior records only	no promotion
+WCQ-096	WCC-032	verification	prior records only	no promotion
+WCQ-097	WCC-033	theory	missing cache rejection, fallback pending	no promotion
+WCQ-098	WCC-033	counterexample	missing cache rejection, fallback pending	no promotion
+WCQ-099	WCC-033	verification	missing cache rejection, fallback pending	no promotion
+WCQ-100	WCC-034	theory	cache local to stream	no promotion
+WCQ-101	WCC-034	counterexample	cache local to stream	no promotion
+WCQ-102	WCC-034	verification	cache local to stream	no promotion
+WCQ-103	WCC-035	theory	finite snapshot intervals only	no promotion
+WCQ-104	WCC-035	counterexample	finite snapshot intervals only	no promotion
+WCQ-105	WCC-035	verification	finite snapshot intervals only	no promotion
+WCQ-106	WCC-036	theory	prior records only	no promotion
+WCQ-107	WCC-036	counterexample	prior records only	no promotion
+WCQ-108	WCC-036	verification	prior records only	no promotion
+WCQ-109	WCC-037	theory	prior records only	no promotion
+WCQ-110	WCC-037	counterexample	prior records only	no promotion
+WCQ-111	WCC-037	verification	prior records only	no promotion
+WCQ-112	WCC-038	theory	prior records only	no promotion
+WCQ-113	WCC-038	counterexample	prior records only	no promotion
+WCQ-114	WCC-038	verification	prior records only	no promotion
+WCQ-115	WCC-039	theory	prior records only	no promotion
+WCQ-116	WCC-039	counterexample	prior records only	no promotion
+WCQ-117	WCC-039	verification	prior records only	no promotion
+WCQ-118	WCC-040	theory	prior records only	no promotion
+WCQ-119	WCC-040	counterexample	prior records only	no promotion
+WCQ-120	WCC-040	verification	prior records only	no promotion
+WCQ-121	WCC-041	theory	prior records only	no promotion
+WCQ-122	WCC-041	counterexample	prior records only	no promotion
+WCQ-123	WCC-041	verification	prior records only	no promotion
+WCQ-124	WCC-042	theory	prior records only	no promotion
+WCQ-125	WCC-042	counterexample	prior records only	no promotion
+WCQ-126	WCC-042	verification	prior records only	no promotion
+WCQ-127	WCC-043	theory	prior records only	no promotion
+WCQ-128	WCC-043	counterexample	prior records only	no promotion
+WCQ-129	WCC-043	verification	prior records only	no promotion
+WCQ-130	WCC-044	theory	prior records only	no promotion
+WCQ-131	WCC-044	counterexample	prior records only	no promotion
+WCQ-132	WCC-044	verification	prior records only	no promotion
+WCQ-133	WCC-045	theory	prior records only	no promotion
+WCQ-134	WCC-045	counterexample	prior records only	no promotion
+WCQ-135	WCC-045	verification	prior records only	no promotion
+WCQ-136	WCC-046	theory	prior records only	no promotion
+WCQ-137	WCC-046	counterexample	prior records only	no promotion
+WCQ-138	WCC-046	verification	prior records only	no promotion
+WCQ-139	WCC-047	theory	prior records only	no promotion
+WCQ-140	WCC-047	counterexample	prior records only	no promotion
+WCQ-141	WCC-047	verification	prior records only	no promotion
+WCQ-142	WCC-048	theory	prior records only	no promotion
+WCQ-143	WCC-048	counterexample	prior records only	no promotion
+WCQ-144	WCC-048	verification	prior records only	no promotion
+WCQ-145	WCC-049	theory	prior records only	no promotion
+WCQ-146	WCC-049	counterexample	prior records only	no promotion
+WCQ-147	WCC-049	verification	prior records only	no promotion
+WCQ-148	WCC-050	theory	prior records only	no promotion
+WCQ-149	WCC-050	counterexample	prior records only	no promotion
+WCQ-150	WCC-050	verification	prior records only	no promotion
+WCQ-151	WCC-051	theory	prior records only	no promotion
+WCQ-152	WCC-051	counterexample	prior records only	no promotion
+WCQ-153	WCC-051	verification	prior records only	no promotion
+WCQ-154	WCC-052	theory	prior records only	no promotion
+WCQ-155	WCC-052	counterexample	prior records only	no promotion
+WCQ-156	WCC-052	verification	prior records only	no promotion
+WCQ-157	WCC-053	theory	prior records only	no promotion
+WCQ-158	WCC-053	counterexample	prior records only	no promotion
+WCQ-159	WCC-053	verification	prior records only	no promotion
+WCQ-160	WCC-054	theory	prior records only	no promotion
+WCQ-161	WCC-054	counterexample	prior records only	no promotion
+WCQ-162	WCC-054	verification	prior records only	no promotion
+WCQ-163	WCC-055	theory	prior records only	no promotion
+WCQ-164	WCC-055	counterexample	prior records only	no promotion
+WCQ-165	WCC-055	verification	prior records only	no promotion
+WCQ-166	WCC-056	theory	prior records only	no promotion
+WCQ-167	WCC-056	counterexample	prior records only	no promotion
+WCQ-168	WCC-056	verification	prior records only	no promotion
+WCQ-169	WCC-057	theory	prior records only	no promotion
+WCQ-170	WCC-057	counterexample	prior records only	no promotion
+WCQ-171	WCC-057	verification	prior records only	no promotion
+WCQ-172	WCC-058	theory	prior records only	no promotion
+WCQ-173	WCC-058	counterexample	prior records only	no promotion
+WCQ-174	WCC-058	verification	prior records only	no promotion
+WCQ-175	WCC-059	theory	prior records only	no promotion
+WCQ-176	WCC-059	counterexample	prior records only	no promotion
+WCQ-177	WCC-059	verification	prior records only	no promotion
+WCQ-178	WCC-060	theory	prior records only	no promotion
+WCQ-179	WCC-060	counterexample	prior records only	no promotion
+WCQ-180	WCC-060	verification	prior records only	no promotion
+WCQ-181	WCC-061	theory	prior records only	no promotion
+WCQ-182	WCC-061	counterexample	prior records only	no promotion
+WCQ-183	WCC-061	verification	prior records only	no promotion
+WCQ-184	WCC-062	theory	prior records only	no promotion
+WCQ-185	WCC-062	counterexample	prior records only	no promotion
+WCQ-186	WCC-062	verification	prior records only	no promotion
+WCQ-187	WCC-063	theory	prior records only	no promotion
+WCQ-188	WCC-063	counterexample	prior records only	no promotion
+WCQ-189	WCC-063	verification	prior records only	no promotion
+WCQ-190	WCC-064	theory	prior records only	no promotion
+WCQ-191	WCC-064	counterexample	prior records only	no promotion
+WCQ-192	WCC-064	verification	prior records only	no promotion
+WCQ-193	WCC-065	theory	prior records only	no promotion
+WCQ-194	WCC-065	counterexample	prior records only	no promotion
+WCQ-195	WCC-065	verification	prior records only	no promotion
+WCQ-196	WCC-066	theory	prior records only	no promotion
+WCQ-197	WCC-066	counterexample	prior records only	no promotion
+WCQ-198	WCC-066	verification	prior records only	no promotion
+WCQ-199	WCC-067	theory	prior records only	no promotion
+WCQ-200	WCC-067	counterexample	prior records only	no promotion
+WCQ-201	WCC-067	verification	prior records only	no promotion
+WCQ-202	WCC-068	theory	prior records only	no promotion
+WCQ-203	WCC-068	counterexample	prior records only	no promotion
+WCQ-204	WCC-068	verification	prior records only	no promotion
+WCQ-205	WCC-069	theory	prior records only	no promotion
+WCQ-206	WCC-069	counterexample	prior records only	no promotion
+WCQ-207	WCC-069	verification	prior records only	no promotion
+WCQ-208	WCC-070	theory	prior records only	no promotion
+WCQ-209	WCC-070	counterexample	prior records only	no promotion
+WCQ-210	WCC-070	verification	prior records only	no promotion
+WCQ-211	WCC-071	theory	prior records only	no promotion
+WCQ-212	WCC-071	counterexample	prior records only	no promotion
+WCQ-213	WCC-071	verification	prior records only	no promotion
+WCQ-214	WCC-072	theory	prior records only	no promotion
+WCQ-215	WCC-072	counterexample	prior records only	no promotion
+WCQ-216	WCC-072	verification	prior records only	no promotion
+WCQ-217	WCC-073	theory	prior records only	no promotion
+WCQ-218	WCC-073	counterexample	prior records only	no promotion
+WCQ-219	WCC-073	verification	prior records only	no promotion
+WCQ-220	WCC-074	theory	prior records only	no promotion
+WCQ-221	WCC-074	counterexample	prior records only	no promotion
+WCQ-222	WCC-074	verification	prior records only	no promotion
+WCQ-223	WCC-075	theory	prior records only	no promotion
+WCQ-224	WCC-075	counterexample	prior records only	no promotion
+WCQ-225	WCC-075	verification	prior records only	no promotion
+WCQ-226	WCC-076	theory	prior records only	no promotion
+WCQ-227	WCC-076	counterexample	prior records only	no promotion
+WCQ-228	WCC-076	verification	prior records only	no promotion
+WCQ-229	WCC-077	theory	prior records only	no promotion
+WCQ-230	WCC-077	counterexample	prior records only	no promotion
+WCQ-231	WCC-077	verification	prior records only	no promotion
+WCQ-232	WCC-078	theory	prior records only	no promotion
+WCQ-233	WCC-078	counterexample	prior records only	no promotion
+WCQ-234	WCC-078	verification	prior records only	no promotion
+WCQ-235	WCC-079	theory	prior records only	no promotion
+WCQ-236	WCC-079	counterexample	prior records only	no promotion
+WCQ-237	WCC-079	verification	prior records only	no promotion
+WCQ-238	WCC-080	theory	prior records only	no promotion
+WCQ-239	WCC-080	counterexample	prior records only	no promotion
+WCQ-240	WCC-080	verification	prior records only	no promotion
+WCQ-241	WCC-081	theory	provider trust unchanged	no promotion
+WCQ-242	WCC-081	counterexample	provider trust unchanged	no promotion
+WCQ-243	WCC-081	verification	provider trust unchanged	no promotion
+WCQ-244	WCC-082	theory	prior records only	no promotion
+WCQ-245	WCC-082	counterexample	prior records only	no promotion
+WCQ-246	WCC-082	verification	prior records only	no promotion
+WCQ-247	WCC-083	theory	prior records only	no promotion
+WCQ-248	WCC-083	counterexample	prior records only	no promotion
+WCQ-249	WCC-083	verification	prior records only	no promotion
+WCQ-250	WCC-084	theory	expected root binding	no promotion
+WCQ-251	WCC-084	counterexample	expected root binding	no promotion
+WCQ-252	WCC-084	verification	expected root binding	no promotion
+WCQ-253	WCC-085	theory	prior records only	no promotion
+WCQ-254	WCC-085	counterexample	prior records only	no promotion
+WCQ-255	WCC-085	verification	prior records only	no promotion
+WCQ-256	WCC-086	theory	prior records only	no promotion
+WCQ-257	WCC-086	counterexample	prior records only	no promotion
+WCQ-258	WCC-086	verification	prior records only	no promotion
+WCQ-259	WCC-087	theory	prior records only	no promotion
+WCQ-260	WCC-087	counterexample	prior records only	no promotion
+WCQ-261	WCC-087	verification	prior records only	no promotion
+WCQ-262	WCC-088	theory	prior records only	no promotion
+WCQ-263	WCC-088	counterexample	prior records only	no promotion
+WCQ-264	WCC-088	verification	prior records only	no promotion
+WCQ-265	WCC-089	theory	prior records only	no promotion
+WCQ-266	WCC-089	counterexample	prior records only	no promotion
+WCQ-267	WCC-089	verification	prior records only	no promotion
+WCQ-268	WCC-090	theory	prior records only	no promotion
+WCQ-269	WCC-090	counterexample	prior records only	no promotion
+WCQ-270	WCC-090	verification	prior records only	no promotion
+WCQ-271	WCC-091	theory	prior records only	no promotion
+WCQ-272	WCC-091	counterexample	prior records only	no promotion
+WCQ-273	WCC-091	verification	prior records only	no promotion
+WCQ-274	WCC-092	theory	WASM size restrictions	no promotion
+WCQ-275	WCC-092	counterexample	WASM size restrictions	no promotion
+WCQ-276	WCC-092	verification	WASM size restrictions	no promotion
+WCQ-277	WCC-093	theory	32-byte SIMD equality	no promotion
+WCQ-278	WCC-093	counterexample	32-byte SIMD equality	no promotion
+WCQ-279	WCC-093	verification	32-byte SIMD equality	no promotion
+WCQ-280	WCC-094	theory	prior records only	no promotion
+WCQ-281	WCC-094	counterexample	prior records only	no promotion
+WCQ-282	WCC-094	verification	prior records only	no promotion
+WCQ-283	WCC-095	theory	single and repeated process comparison	no promotion
+WCQ-284	WCC-095	counterexample	single and repeated process comparison	no promotion
+WCQ-285	WCC-095	verification	single and repeated process comparison	no promotion
+WCQ-286	WCC-096	theory	abstract patch semantics	no promotion
+WCQ-287	WCC-096	counterexample	abstract patch semantics	no promotion
+WCQ-288	WCC-096	verification	abstract patch semantics	no promotion
+WCQ-289	WCC-097	theory	prior records only	no promotion
+WCQ-290	WCC-097	counterexample	prior records only	no promotion
+WCQ-291	WCC-097	verification	prior records only	no promotion
+WCQ-292	WCC-098	theory	coordinate history induction	no promotion
+WCQ-293	WCC-098	counterexample	coordinate history induction	no promotion
+WCQ-294	WCC-098	verification	coordinate history induction	no promotion
+WCQ-295	WCC-099	theory	expected root checked, chain supplied externally	no promotion
+WCQ-296	WCC-099	counterexample	expected root checked, chain supplied externally	no promotion
+WCQ-297	WCC-099	verification	expected root checked, chain supplied externally	no promotion
+WCQ-298	WCC-100	theory	scope restrictions	no promotion
+WCQ-299	WCC-100	counterexample	scope restrictions	no promotion
+WCQ-300	WCC-100	verification	scope restrictions	no promotion
