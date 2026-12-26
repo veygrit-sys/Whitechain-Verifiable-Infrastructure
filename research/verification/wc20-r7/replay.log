@@ -1,0 +1,10 @@
+r7/target/release/native 1
+'WC7.exactTrace' depends on axioms: [propext]
+540 ordered canonical responses identical
+r7/target/release/native 8
+'WC7.exactTrace' depends on axioms: [propext]
+540 ordered canonical responses identical
+r7/fast/target/release/native 8
+'WC7.exactTrace' depends on axioms: [propext]
+540 ordered canonical responses identical
+permutation rejected
