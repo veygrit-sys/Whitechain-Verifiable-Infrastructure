@@ -1,0 +1,5 @@
+'WC7.stepOK' depends on axioms: [propext, Quot.sound]
+'WC7.streamOK' depends on axioms: [propext, Quot.sound]
+'WC7.route' depends on axioms: [propext]
+'WC7.noAlias' depends on axioms: [propext]
+'WC7.ordered' depends on axioms: [propext]
