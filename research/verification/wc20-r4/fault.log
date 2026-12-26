@@ -1,0 +1,3 @@
+'WC3.busyProjection' depends on axioms: [propext]
+'WC3.durableProjection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WC3.busySafety' depends on axioms: [propext, Classical.choice, Quot.sound]
