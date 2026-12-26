@@ -1,0 +1,5 @@
+'WC3.permSum' depends on axioms: [propext, Quot.sound]
+'WC3.migration' depends on axioms: [propext, Quot.sound]
+'WC3.pending' depends on axioms: [propext, Quot.sound]
+'WC3.stale' does not depend on any axioms
+'WC3.refine' depends on axioms: [propext, Classical.choice, Quot.sound]
