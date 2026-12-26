@@ -1,0 +1,106 @@
+{
+  "fixtures": {
+    "fixtures": [
+      "proofs",
+      "fees",
+      "blocks",
+      "anchors",
+      "active"
+    ],
+    "linked_blocks": 1000,
+    "decode_roots": 60,
+    "bad_requests": 2
+  },
+  "rounds": 6,
+  "results": {
+    "launch": [
+      {
+        "ns": 1906679393,
+        "max_child_rss_kib": 14464,
+        "requests": 62,
+        "input_bytes": 380946,
+        "output_bytes": 395430
+      },
+      {
+        "ns": 1802640654,
+        "max_child_rss_kib": 14464,
+        "requests": 62,
+        "input_bytes": 380946,
+        "output_bytes": 395430
+      },
+      {
+        "ns": 1819745129,
+        "max_child_rss_kib": 14464,
+        "requests": 62,
+        "input_bytes": 380946,
+        "output_bytes": 395430
+      },
+      {
+        "ns": 1707413796,
+        "max_child_rss_kib": 14336,
+        "requests": 62,
+        "input_bytes": 380946,
+        "output_bytes": 395430
+      },
+      {
+        "ns": 1784406626,
+        "max_child_rss_kib": 14464,
+        "requests": 62,
+        "input_bytes": 380946,
+        "output_bytes": 395430
+      },
+      {
+        "ns": 1753028834,
+        "max_child_rss_kib": 14464,
+        "requests": 62,
+        "input_bytes": 380946,
+        "output_bytes": 395430
+      }
+    ],
+    "worker": [
+      {
+        "ns": 44981068,
+        "max_child_rss_kib": 14464,
+        "requests": 62,
+        "input_bytes": 380946,
+        "output_bytes": 395430
+      },
+      {
+        "ns": 63689503,
+        "max_child_rss_kib": 14464,
+        "requests": 62,
+        "input_bytes": 380946,
+        "output_bytes": 395430
+      },
+      {
+        "ns": 65322557,
+        "max_child_rss_kib": 14464,
+        "requests": 62,
+        "input_bytes": 380946,
+        "output_bytes": 395430
+      },
+      {
+        "ns": 44356209,
+        "max_child_rss_kib": 14464,
+        "requests": 62,
+        "input_bytes": 380946,
+        "output_bytes": 395430
+      },
+      {
+        "ns": 45405457,
+        "max_child_rss_kib": 14464,
+        "requests": 62,
+        "input_bytes": 380946,
+        "output_bytes": 395430
+      },
+      {
+        "ns": 49169880,
+        "max_child_rss_kib": 14464,
+        "requests": 62,
+        "input_bytes": 380946,
+        "output_bytes": 395430
+      }
+    ]
+  },
+  "speed_median_ratio": 37.927935482799285
+}
