@@ -1,0 +1,13 @@
+'WC8.size' does not depend on any axioms
+'WC8.byteCount' does not depend on any axioms
+'WC8.last' does not depend on any axioms
+'WC8.route' depends on axioms: [propext]
+'WC8.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WC8.disjoint' depends on axioms: [propext, Quot.sound]
+'WC8.panels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WC8.resume' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WC8.overlay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WC8.separate' does not depend on any axioms
+'WC8.sparse' depends on axioms: [propext, Quot.sound]
+'WC8.tenM' does not depend on any axioms
+'WC8.hundredM' does not depend on any axioms
