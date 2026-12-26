@@ -1,0 +1,36 @@
+'Whitechain.chainBinding' does not depend on any axioms
+'Whitechain.rootBinding' does not depend on any axioms
+'Whitechain.versionBinding' does not depend on any axioms
+'Whitechain.composePredicate' does not depend on any axioms
+'Whitechain.losslessLookup' does not depend on any axioms
+'Whitechain.restoreFromExactDelta' depends on axioms: [propext, Quot.sound]
+'Whitechain.mismatchRejected' does not depend on any axioms
+'Whitechain.migrationSumTwo' depends on axioms: [propext, Quot.sound]
+'Whitechain.conservation' depends on axioms: [propext, Quot.sound]
+'Whitechain.noNegativeDebit' depends on axioms: [propext, Quot.sound]
+'Whitechain.consumedNotFresh' does not depend on any axioms
+'Whitechain.consumePreserves' does not depend on any axioms
+'Whitechain.consumeIdempotent' does not depend on any axioms
+'Whitechain.consumeCommutes' does not depend on any axioms
+'Whitechain.feeMonotone' depends on axioms: [propext, Quot.sound]
+'Whitechain.notBeforeDeadline' depends on axioms: [propext, Quot.sound]
+'Whitechain.invalidGame' does not depend on any axioms
+'Whitechain.retryBound' depends on axioms: [propext, Quot.sound]
+'Whitechain.invariantTrace' does not depend on any axioms
+'Whitechain.modularAdd' depends on axioms: [propext]
+'Retry.boundKey' depends on axioms: [propext]
+'Retry.stable' depends on axioms: [propext]
+'Retry.retry' depends on axioms: [propext]
+'Retry.conserved' depends on axioms: [propext]
+'Retry.persists' depends on axioms: [propext]
+'Retry.freshLog' depends on axioms: [propext]
+'Retry.uniqueLog' depends on axioms: [propext]
+'Retry.sumBalance' depends on axioms: [propext, Quot.sound]
+'Retry.replaySuffix' depends on axioms: [propext]
+'Retry.allRetries' depends on axioms: [propext]
+'Retry.conflictOrder' does not depend on any axioms
+'Retry.sqlRefines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Retry.cutRefines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Retry.traceRefines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Retry.project' depends on axioms: [propext]
+'Retry.safeHistory' depends on axioms: [propext, Classical.choice, Quot.sound]
