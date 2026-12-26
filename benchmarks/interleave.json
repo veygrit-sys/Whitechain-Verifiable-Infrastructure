@@ -1,0 +1,1028 @@
+{
+ "inputs": [
+  "reset",
+  "0 4 record",
+  "0 5 normal",
+  "0 4 normal",
+  "1 7 normal",
+  "1 5 normal",
+  "reset",
+  "0 4 debit",
+  "0 5 normal",
+  "0 4 normal",
+  "1 7 normal",
+  "1 5 normal",
+  "reset",
+  "0 4 commit",
+  "0 5 normal",
+  "0 4 normal",
+  "1 7 normal",
+  "1 5 normal",
+  "reset",
+  "0 4 record",
+  "0 5 normal",
+  "0 5 normal",
+  "0 4 normal",
+  "0 4 normal",
+  "1 7 normal",
+  "1 5 normal",
+  "reset",
+  "0 4 debit",
+  "0 5 normal",
+  "0 4 normal",
+  "0 5 normal",
+  "0 4 normal",
+  "1 7 normal",
+  "1 5 normal",
+  "reset",
+  "0 4 commit",
+  "0 5 normal",
+  "0 4 normal",
+  "0 5 normal",
+  "0 4 normal",
+  "1 7 normal",
+  "1 5 normal",
+  "reset",
+  "0 4 record",
+  "0 5 normal",
+  "0 4 normal",
+  "0 5 normal",
+  "0 5 normal",
+  "0 4 normal",
+  "0 4 normal",
+  "0 5 normal",
+  "0 4 normal",
+  "1 7 normal",
+  "1 5 normal",
+  "reset",
+  "0 4 debit",
+  "0 5 normal",
+  "0 4 normal",
+  "0 4 normal",
+  "0 4 normal",
+  "0 5 normal",
+  "0 5 normal",
+  "0 5 normal",
+  "0 4 normal",
+  "1 7 normal",
+  "1 5 normal",
+  "reset",
+  "0 4 commit",
+  "0 4 normal",
+  "0 4 normal",
+  "0 4 normal",
+  "0 5 normal",
+  "0 5 normal",
+  "0 5 normal",
+  "0 5 normal",
+  "0 4 normal",
+  "1 7 normal",
+  "1 5 normal",
+  "reset",
+  "0 4 record",
+  "0 5 normal",
+  "0 5 normal",
+  "0 5 normal",
+  "0 4 normal",
+  "0 4 normal",
+  "0 4 normal",
+  "0 5 normal",
+  "0 4 normal",
+  "0 4 normal",
+  "0 4 normal",
+  "0 5 normal",
+  "0 5 normal",
+  "0 4 normal",
+  "0 5 normal",
+  "0 5 normal",
+  "0 4 normal",
+  "1 7 normal",
+  "1 5 normal",
+  "reset",
+  "0 4 debit",
+  "0 5 normal",
+  "0 4 normal",
+  "0 4 normal",
+  "0 5 normal",
+  "0 4 normal",
+  "0 5 normal",
+  "0 4 normal",
+  "0 5 normal",
+  "0 4 normal",
+  "0 4 normal",
+  "0 5 normal",
+  "0 5 normal",
+  "0 5 normal",
+  "0 5 normal",
+  "0 4 normal",
+  "0 4 normal",
+  "1 7 normal",
+  "1 5 normal",
+  "reset",
+  "0 4 commit",
+  "0 4 normal",
+  "0 4 normal",
+  "0 5 normal",
+  "0 4 normal",
+  "0 5 normal",
+  "0 5 normal",
+  "0 5 normal",
+  "0 5 normal",
+  "0 4 normal",
+  "0 5 normal",
+  "0 4 normal",
+  "0 5 normal",
+  "0 4 normal",
+  "0 4 normal",
+  "0 5 normal",
+  "0 4 normal",
+  "1 7 normal",
+  "1 5 normal"
+ ],
+ "observations": [
+  [
+   "lost",
+   null
+  ],
+  [
+   "accepted",
+   [
+    5,
+    {
+     "0": 5
+    }
+   ]
+  ],
+  [
+   "conflict",
+   [
+    5,
+    {
+     "0": 5
+    }
+   ]
+  ],
+  [
+   "insufficient",
+   [
+    5,
+    {
+     "0": 5
+    }
+   ]
+  ],
+  [
+   "accepted",
+   [
+    0,
+    {
+     "0": 5,
+     "1": 5
+    }
+   ]
+  ],
+  [
+   "lost",
+   null
+  ],
+  [
+   "accepted",
+   [
+    5,
+    {
+     "0": 5
+    }
+   ]
+  ],
+  [
+   "conflict",
+   [
+    5,
+    {
+     "0": 5
+    }
+   ]
+  ],
+  [
+   "insufficient",
+   [
+    5,
+    {
+     "0": 5
+    }
+   ]
+  ],
+  [
+   "accepted",
+   [
+    0,
+    {
+     "0": 5,
+     "1": 5
+    }
+   ]
+  ],
+  [
+   "lost",
+   null
+  ],
+  [
+   "conflict",
+   [
+    6,
+    {
+     "0": 4
+    }
+   ]
+  ],
+  [
+   "retry",
+   [
+    6,
+    {
+     "0": 4
+    }
+   ]
+  ],
+  [
+   "insufficient",
+   [
+    6,
+    {
+     "0": 4
+    }
+   ]
+  ],
+  [
+   "accepted",
+   [
+    1,
+    {
+     "0": 4,
+     "1": 5
+    }
+   ]
+  ],
+  [
+   "lost",
+   null
+  ],
+  [
+   "accepted",
+   null
+  ],
+  [
+   "retry",
+   null
+  ],
+  [
+   "conflict",
+   [
+    5,
+    {
+     "0": 5
+    }
+   ]
+  ],
+  [
+   "conflict",
+   [
+    5,
+    {
+     "0": 5
+    }
+   ]
+  ],
+  [
+   "insufficient",
+   [
+    5,
+    {
+     "0": 5
+    }
+   ]
+  ],
+  [
+   "accepted",
+   [
+    0,
+    {
+     "0": 5,
+     "1": 5
+    }
+   ]
+  ],
+  [
+   "lost",
+   null
+  ],
+  [
+   "accepted",
+   null
+  ],
+  [
+   "conflict",
+   null
+  ],
+  [
+   "retry",
+   [
+    5,
+    {
+     "0": 5
+    }
+   ]
+  ],
+  [
+   "conflict",
+   [
+    5,
+    {
+     "0": 5
+    }
+   ]
+  ],
+  [
+   "insufficient",
+   [
+    5,
+    {
+     "0": 5
+    }
+   ]
+  ],
+  [
+   "accepted",
+   [
+    0,
+    {
+     "0": 5,
+     "1": 5
+    }
+   ]
+  ],
+  [
+   "lost",
+   null
+  ],
+  [
+   "conflict",
+   null
+  ],
+  [
+   "retry",
+   null
+  ],
+  [
+   "conflict",
+   [
+    6,
+    {
+     "0": 4
+    }
+   ]
+  ],
+  [
+   "retry",
+   [
+    6,
+    {
+     "0": 4
+    }
+   ]
+  ],
+  [
+   "insufficient",
+   [
+    6,
+    {
+     "0": 4
+    }
+   ]
+  ],
+  [
+   "accepted",
+   [
+    1,
+    {
+     "0": 4,
+     "1": 5
+    }
+   ]
+  ],
+  [
+   "lost",
+   null
+  ],
+  [
+   "accepted",
+   null
+  ],
+  [
+   "conflict",
+   null
+  ],
+  [
+   "retry",
+   null
+  ],
+  [
+   "retry",
+   null
+  ],
+  [
+   "conflict",
+   null
+  ],
+  [
+   "conflict",
+   null
+  ],
+  [
+   "retry",
+   [
+    5,
+    {
+     "0": 5
+    }
+   ]
+  ],
+  [
+   "conflict",
+   [
+    5,
+    {
+     "0": 5
+    }
+   ]
+  ],
+  [
+   "insufficient",
+   [
+    5,
+    {
+     "0": 5
+    }
+   ]
+  ],
+  [
+   "accepted",
+   [
+    0,
+    {
+     "0": 5,
+     "1": 5
+    }
+   ]
+  ],
+  [
+   "lost",
+   null
+  ],
+  [
+   "accepted",
+   null
+  ],
+  [
+   "conflict",
+   null
+  ],
+  [
+   "conflict",
+   null
+  ],
+  [
+   "conflict",
+   null
+  ],
+  [
+   "retry",
+   null
+  ],
+  [
+   "retry",
+   null
+  ],
+  [
+   "retry",
+   [
+    5,
+    {
+     "0": 5
+    }
+   ]
+  ],
+  [
+   "conflict",
+   [
+    5,
+    {
+     "0": 5
+    }
+   ]
+  ],
+  [
+   "insufficient",
+   [
+    5,
+    {
+     "0": 5
+    }
+   ]
+  ],
+  [
+   "accepted",
+   [
+    0,
+    {
+     "0": 5,
+     "1": 5
+    }
+   ]
+  ],
+  [
+   "lost",
+   null
+  ],
+  [
+   "retry",
+   null
+  ],
+  [
+   "retry",
+   null
+  ],
+  [
+   "retry",
+   null
+  ],
+  [
+   "conflict",
+   null
+  ],
+  [
+   "conflict",
+   null
+  ],
+  [
+   "conflict",
+   null
+  ],
+  [
+   "conflict",
+   [
+    6,
+    {
+     "0": 4
+    }
+   ]
+  ],
+  [
+   "retry",
+   [
+    6,
+    {
+     "0": 4
+    }
+   ]
+  ],
+  [
+   "insufficient",
+   [
+    6,
+    {
+     "0": 4
+    }
+   ]
+  ],
+  [
+   "accepted",
+   [
+    1,
+    {
+     "0": 4,
+     "1": 5
+    }
+   ]
+  ],
+  [
+   "lost",
+   null
+  ],
+  [
+   "accepted",
+   null
+  ],
+  [
+   "retry",
+   null
+  ],
+  [
+   "retry",
+   null
+  ],
+  [
+   "conflict",
+   null
+  ],
+  [
+   "conflict",
+   null
+  ],
+  [
+   "conflict",
+   null
+  ],
+  [
+   "retry",
+   null
+  ],
+  [
+   "conflict",
+   null
+  ],
+  [
+   "conflict",
+   null
+  ],
+  [
+   "conflict",
+   null
+  ],
+  [
+   "retry",
+   null
+  ],
+  [
+   "retry",
+   null
+  ],
+  [
+   "conflict",
+   null
+  ],
+  [
+   "retry",
+   null
+  ],
+  [
+   "retry",
+   [
+    5,
+    {
+     "0": 5
+    }
+   ]
+  ],
+  [
+   "conflict",
+   [
+    5,
+    {
+     "0": 5
+    }
+   ]
+  ],
+  [
+   "insufficient",
+   [
+    5,
+    {
+     "0": 5
+    }
+   ]
+  ],
+  [
+   "accepted",
+   [
+    0,
+    {
+     "0": 5,
+     "1": 5
+    }
+   ]
+  ],
+  [
+   "lost",
+   null
+  ],
+  [
+   "accepted",
+   null
+  ],
+  [
+   "conflict",
+   null
+  ],
+  [
+   "conflict",
+   null
+  ],
+  [
+   "retry",
+   null
+  ],
+  [
+   "conflict",
+   null
+  ],
+  [
+   "retry",
+   null
+  ],
+  [
+   "conflict",
+   null
+  ],
+  [
+   "retry",
+   null
+  ],
+  [
+   "conflict",
+   null
+  ],
+  [
+   "conflict",
+   null
+  ],
+  [
+   "retry",
+   null
+  ],
+  [
+   "retry",
+   null
+  ],
+  [
+   "retry",
+   null
+  ],
+  [
+   "retry",
+   null
+  ],
+  [
+   "conflict",
+   [
+    5,
+    {
+     "0": 5
+    }
+   ]
+  ],
+  [
+   "conflict",
+   [
+    5,
+    {
+     "0": 5
+    }
+   ]
+  ],
+  [
+   "insufficient",
+   [
+    5,
+    {
+     "0": 5
+    }
+   ]
+  ],
+  [
+   "accepted",
+   [
+    0,
+    {
+     "0": 5,
+     "1": 5
+    }
+   ]
+  ],
+  [
+   "lost",
+   null
+  ],
+  [
+   "retry",
+   null
+  ],
+  [
+   "retry",
+   null
+  ],
+  [
+   "conflict",
+   null
+  ],
+  [
+   "retry",
+   null
+  ],
+  [
+   "conflict",
+   null
+  ],
+  [
+   "conflict",
+   null
+  ],
+  [
+   "conflict",
+   null
+  ],
+  [
+   "conflict",
+   null
+  ],
+  [
+   "retry",
+   null
+  ],
+  [
+   "conflict",
+   null
+  ],
+  [
+   "retry",
+   null
+  ],
+  [
+   "conflict",
+   null
+  ],
+  [
+   "retry",
+   null
+  ],
+  [
+   "retry",
+   null
+  ],
+  [
+   "conflict",
+   [
+    6,
+    {
+     "0": 4
+    }
+   ]
+  ],
+  [
+   "retry",
+   [
+    6,
+    {
+     "0": 4
+    }
+   ]
+  ],
+  [
+   "insufficient",
+   [
+    6,
+    {
+     "0": 4
+    }
+   ]
+  ],
+  [
+   "accepted",
+   [
+    1,
+    {
+     "0": 4,
+     "1": 5
+    }
+   ]
+  ]
+ ],
+ "lean": [
+  "lost 10 0 0",
+  "accepted 5 5 0",
+  "conflict 5 5 0",
+  "insufficient 5 5 0",
+  "accepted 0 5 5",
+  "lost 10 0 0",
+  "accepted 5 5 0",
+  "conflict 5 5 0",
+  "insufficient 5 5 0",
+  "accepted 0 5 5",
+  "lost 6 4 0",
+  "conflict 6 4 0",
+  "retry 6 4 0",
+  "insufficient 6 4 0",
+  "accepted 1 4 5",
+  "lost 10 0 0",
+  "accepted 5 5 0",
+  "retry 5 5 0",
+  "conflict 5 5 0",
+  "conflict 5 5 0",
+  "insufficient 5 5 0",
+  "accepted 0 5 5",
+  "lost 10 0 0",
+  "accepted 5 5 0",
+  "conflict 5 5 0",
+  "retry 5 5 0",
+  "conflict 5 5 0",
+  "insufficient 5 5 0",
+  "accepted 0 5 5",
+  "lost 6 4 0",
+  "conflict 6 4 0",
+  "retry 6 4 0",
+  "conflict 6 4 0",
+  "retry 6 4 0",
+  "insufficient 6 4 0",
+  "accepted 1 4 5",
+  "lost 10 0 0",
+  "accepted 5 5 0",
+  "conflict 5 5 0",
+  "retry 5 5 0",
+  "retry 5 5 0",
+  "conflict 5 5 0",
+  "conflict 5 5 0",
+  "retry 5 5 0",
+  "conflict 5 5 0",
+  "insufficient 5 5 0",
+  "accepted 0 5 5",
+  "lost 10 0 0",
+  "accepted 5 5 0",
+  "conflict 5 5 0",
+  "conflict 5 5 0",
+  "conflict 5 5 0",
+  "retry 5 5 0",
+  "retry 5 5 0",
+  "retry 5 5 0",
+  "conflict 5 5 0",
+  "insufficient 5 5 0",
+  "accepted 0 5 5",
+  "lost 6 4 0",
+  "retry 6 4 0",
+  "retry 6 4 0",
+  "retry 6 4 0",
+  "conflict 6 4 0",
+  "conflict 6 4 0",
+  "conflict 6 4 0",
+  "conflict 6 4 0",
+  "retry 6 4 0",
+  "insufficient 6 4 0",
+  "accepted 1 4 5",
+  "lost 10 0 0",
+  "accepted 5 5 0",
+  "retry 5 5 0",
+  "retry 5 5 0",
+  "conflict 5 5 0",
+  "conflict 5 5 0",
+  "conflict 5 5 0",
+  "retry 5 5 0",
+  "conflict 5 5 0",
+  "conflict 5 5 0",
+  "conflict 5 5 0",
+  "retry 5 5 0",
+  "retry 5 5 0",
+  "conflict 5 5 0",
+  "retry 5 5 0",
+  "retry 5 5 0",
+  "conflict 5 5 0",
+  "insufficient 5 5 0",
+  "accepted 0 5 5",
+  "lost 10 0 0",
+  "accepted 5 5 0",
+  "conflict 5 5 0",
+  "conflict 5 5 0",
+  "retry 5 5 0",
+  "conflict 5 5 0",
+  "retry 5 5 0",
+  "conflict 5 5 0",
+  "retry 5 5 0",
+  "conflict 5 5 0",
+  "conflict 5 5 0",
+  "retry 5 5 0",
+  "retry 5 5 0",
+  "retry 5 5 0",
+  "retry 5 5 0",
+  "conflict 5 5 0",
+  "conflict 5 5 0",
+  "insufficient 5 5 0",
+  "accepted 0 5 5",
+  "lost 6 4 0",
+  "retry 6 4 0",
+  "retry 6 4 0",
+  "conflict 6 4 0",
+  "retry 6 4 0",
+  "conflict 6 4 0",
+  "conflict 6 4 0",
+  "conflict 6 4 0",
+  "conflict 6 4 0",
+  "retry 6 4 0",
+  "conflict 6 4 0",
+  "retry 6 4 0",
+  "conflict 6 4 0",
+  "retry 6 4 0",
+  "retry 6 4 0",
+  "conflict 6 4 0",
+  "retry 6 4 0",
+  "insufficient 6 4 0",
+  "accepted 1 4 5"
+ ]
+}
