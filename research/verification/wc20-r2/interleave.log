@@ -1,0 +1,1 @@
+{"terminations": {"record": 4, "debit": 4, "commit": 4}, "workers": [2, 4, 8, 16], "responses": {"lost": 12, "accepted": 20, "conflict": 45, "insufficient": 12, "retry": 37}, "snapshots": 48, "events": 126}
