@@ -77,3 +77,5 @@ The current repository is private. External reviewers will need authorized acces
 ### 2026-12-27 offline validation
 
 The [validated recovery run](research/improvement-runs/20261227-0050-CI07/README.md) records the three interruption cases, the mock SDK replay and WCQ-355's interim-credit boundary. See the [improvement ledger](research/continuous-improvement.tsv) for scopes and follow-up.
+
+CI05の行照合とバイト照合、およびWCQ-420の通貨別候補境界を再検算した。[2026-12-27の検証](research/improvement-runs/20261227-0150-CI05/README.md)

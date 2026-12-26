@@ -1,0 +1,7 @@
+canonical: lines_equal=True, bytes_equal=True
+no terminal LF: lines_equal=True, bytes_equal=False
+CRLF: lines_equal=True, bytes_equal=False
+extra blank record: lines_equal=False, bytes_equal=False
+order changed: lines_equal=False, bytes_equal=False
+last record absent: lines_equal=False, bytes_equal=False
+WCQ-420: cases=1944, only_line_amount_ambiguous=330
