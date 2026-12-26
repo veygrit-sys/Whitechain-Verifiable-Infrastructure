@@ -1,0 +1,15 @@
+n=10000 workers=8 root=ed8a5c27356bc3941e0e655eca41c9591377104584e27a677a9f24a20e219c40 partition_s=0.007 build_s=0.004 max_bucket=59
+verified=10000 rebuild_and_verify_s=0.015 total_s=0.025
+26.326158 2788
+n=100000 workers=8 root=117d2968d5966810af77fde02874772f5714fdffb33d5ead5191d5b444187ecb partition_s=0.045 build_s=0.028 max_bucket=440
+verified=100000 rebuild_and_verify_s=0.101 total_s=0.174
+174.986373 3896
+n=1000000 workers=8 root=506ef70b4b194170abac37738b37f9f146a9f744bc997d599455056b64e9fc4e partition_s=0.363 build_s=0.252 max_bucket=4093
+verified=1000000 rebuild_and_verify_s=0.845 total_s=1.459
+1461.166926 16072
+n=10000000 workers=8 root=bf8b8c1a7c3a5b8382bcda485d1a5564af959b14651173592ac90142a231185b partition_s=4.392 build_s=2.689 max_bucket=39681
+verified=10000000 rebuild_and_verify_s=8.835 total_s=15.916
+15921.517777 136312
+n=100000000 workers=8 root=964dae41375f35de9cc3fe1c8bf6b065cbf2d0b14d42648cfae0c9be38565d0a partition_s=37.790 build_s=27.777 max_bucket=392523
+verified=100000000 rebuild_and_verify_s=104.019 total_s=169.586
+169601.097507 1339636
