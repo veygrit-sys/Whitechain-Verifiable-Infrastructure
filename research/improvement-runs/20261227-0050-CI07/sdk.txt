@@ -1,0 +1,2 @@
+PASS | mock testnet 1874 | restarted: unverified | wrong chain and changed block rejected
+PASS | mock mainnet 1875 | restarted: unverified | wrong chain and changed block rejected

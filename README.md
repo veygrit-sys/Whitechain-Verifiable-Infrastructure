@@ -73,3 +73,7 @@ Read-only public RPC, permitted rate limits, locally cached public fixtures, loc
 - [Network fees](https://docs.whitechain.io/learn/network/network-fees)
 
 The current repository is private. External reviewers will need authorized access or a separately approved shareable release.
+
+### 2026-12-27 offline validation
+
+The [validated recovery run](research/improvement-runs/20261227-0050-CI07/README.md) records the three interruption cases, the mock SDK replay and WCQ-355's interim-credit boundary. See the [improvement ledger](research/continuous-improvement.tsv) for scopes and follow-up.
