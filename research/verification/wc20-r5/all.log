@@ -1,0 +1,4 @@
+r4/target/release/reader exact
+fast/target/release/reader exact
+node r4/wasm.mjs fast/w-simd128.wasm exact
+node r4/wasm.mjs fast/w+simd128.wasm exact
