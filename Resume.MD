@@ -64,6 +64,10 @@ PASS | mock mainnet 1875 | restarted: unverified | wrong chain and changed block
 
 The example starts a fresh read after a simulated interruption. It checks both network configurations, rejects a wrong chain ID and rejects a changed block. **Unverified is the expected result.** The mock does not supply a valid state proof. For proof verification with pinned external dependencies, follow the [full SDK setup](sdk/README.md).
 
+## Continuous verification
+
+See the [eight-workstream improvement plan](research/continuous-improvement.md) and [current status ledger](research/continuous-improvement.tsv). The existing hourly research checks this demo's reproducibility, prerequisites and expected output; only verified changes update these instructions. An offline mock or a passing finite regression is not a finality or production readiness result.
+
 ## Scope
 
 These are two independent local checks. The SQLite test covers abrupt process exit for sequential requests against a single-asset database. The SDK test covers observation handling. Neither sends a transaction, establishes L1 finality, tests a power failure or guarantees exactly-once settlement across external systems.
