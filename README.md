@@ -1,5 +1,15 @@
 # Whitechain Verifiable Infrastructure
 
+**[Try the offline recovery demo · 日本語の手順あり](Resume.MD)**
+
+From the repository root, run the SQLite crash-and-retry test with Python 3.12. No keys, funds or package installation required.
+
+```sh
+python3 benchmarks/resume_demo.py
+```
+
+All three cases should end with a balance of **6** and **one payment**. With Node.js 24, run `node sdk/resume.ts` for a separate [mock SDK check](Resume.MD#try-the-whitechain-sdk-offline).
+
 [R8 sparse 160-bit address routing and synthetic 100M-account trials](research/verification/wc20-r8/README.md). All fixture paths checked with the R7 walker, 512 SDK cross-checks per size. Growth tests separate deferred merges from fully materialized output.
 
 [R7 resident Rust SDK and conditional Ethereum checkpoint verification](research/verification/wc20-r7/README.md) · [600 IDs](research/verification/wc20-r7/coverage.tsv). Primary offline joint target 55/60, secondary 38/42. Stability and full implementation proof remain open. A checkpoint-based Ethereum witness binds 100 earlier claims to deployed code, with game eligibility still unverified.
