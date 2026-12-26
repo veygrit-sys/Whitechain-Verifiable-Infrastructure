@@ -1,0 +1,86 @@
+[
+  {
+    "engine": "rust",
+    "case": "wrong_root",
+    "rejected": true,
+    "exit": 101,
+    "stdout_bytes": 0
+  },
+  {
+    "engine": "rust",
+    "case": "wrong_panel",
+    "rejected": true,
+    "exit": 101,
+    "stdout_bytes": 0
+  },
+  {
+    "engine": "rust",
+    "case": "truncated",
+    "rejected": true,
+    "exit": 101,
+    "stdout_bytes": 0
+  },
+  {
+    "engine": "rust",
+    "case": "trailing",
+    "rejected": true,
+    "exit": 101,
+    "stdout_bytes": 0
+  },
+  {
+    "engine": "wasm",
+    "case": "wrong_root",
+    "rejected": true,
+    "exit": 1,
+    "stdout_bytes": 0
+  },
+  {
+    "engine": "wasm",
+    "case": "wrong_panel",
+    "rejected": true,
+    "exit": 1,
+    "stdout_bytes": 0
+  },
+  {
+    "engine": "wasm",
+    "case": "truncated",
+    "rejected": true,
+    "exit": 1,
+    "stdout_bytes": 0
+  },
+  {
+    "engine": "wasm",
+    "case": "trailing",
+    "rejected": true,
+    "exit": 1,
+    "stdout_bytes": 0
+  },
+  {
+    "engine": "simd",
+    "case": "wrong_root",
+    "rejected": true,
+    "exit": 1,
+    "stdout_bytes": 0
+  },
+  {
+    "engine": "simd",
+    "case": "wrong_panel",
+    "rejected": true,
+    "exit": 1,
+    "stdout_bytes": 0
+  },
+  {
+    "engine": "simd",
+    "case": "truncated",
+    "rejected": true,
+    "exit": 1,
+    "stdout_bytes": 0
+  },
+  {
+    "engine": "simd",
+    "case": "trailing",
+    "rejected": true,
+    "exit": 1,
+    "stdout_bytes": 0
+  }
+]

@@ -1,0 +1,532 @@
+{
+  "scope": "Two distinct saved RPC packet roots; 8 rotated fresh processes per engine/condition; 100 is repeated input not new observations. Includes launch, input/output, no pack/network, Python reference; RSS wait4, Linux KiB. No SDK end-to-end speed claim.",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.12.16",
+  "node": "v24.24.0",
+  "sizes": [
+    {
+      "network": "mainnet",
+      "accounts": 4,
+      "paths": 7,
+      "shared_bytes": 8550,
+      "separate_bytes": 10735,
+      "reduction_pct": 20.353982300884955
+    },
+    {
+      "network": "testnet",
+      "accounts": 1,
+      "paths": 1,
+      "shared_bytes": 2154,
+      "separate_bytes": 2154,
+      "reduction_pct": 0.0
+    }
+  ],
+  "summary": [
+    {
+      "repeat": 1,
+      "engine": "python",
+      "p50_ms": 48.083709,
+      "p95_ms": 60.216034,
+      "median_rss_kib": 14976.0
+    },
+    {
+      "repeat": 1,
+      "engine": "rust",
+      "p50_ms": 2.9296025,
+      "p95_ms": 3.166778,
+      "median_rss_kib": 10568.0
+    },
+    {
+      "repeat": 1,
+      "engine": "wasm",
+      "p50_ms": 62.9874345,
+      "p95_ms": 105.963576,
+      "median_rss_kib": 39660.0
+    },
+    {
+      "repeat": 1,
+      "engine": "simd",
+      "p50_ms": 62.0935665,
+      "p95_ms": 66.332017,
+      "median_rss_kib": 39880.0
+    },
+    {
+      "repeat": 100,
+      "engine": "python",
+      "p50_ms": 61.636638,
+      "p95_ms": 65.732745,
+      "median_rss_kib": 14976.0
+    },
+    {
+      "repeat": 100,
+      "engine": "rust",
+      "p50_ms": 11.6404155,
+      "p95_ms": 12.054166,
+      "median_rss_kib": 10568.0
+    },
+    {
+      "repeat": 100,
+      "engine": "wasm",
+      "p50_ms": 79.171896,
+      "p95_ms": 93.150793,
+      "median_rss_kib": 46932.0
+    },
+    {
+      "repeat": 100,
+      "engine": "simd",
+      "p50_ms": 82.304463,
+      "p95_ms": 98.681634,
+      "median_rss_kib": 47814.0
+    }
+  ],
+  "raw": [
+    {
+      "repeat": 1,
+      "trial": 0,
+      "engine": "python",
+      "ms": 57.447151,
+      "rss_kib": 14976
+    },
+    {
+      "repeat": 1,
+      "trial": 0,
+      "engine": "rust",
+      "ms": 3.117704,
+      "rss_kib": 10568
+    },
+    {
+      "repeat": 1,
+      "trial": 0,
+      "engine": "wasm",
+      "ms": 69.207433,
+      "rss_kib": 39692
+    },
+    {
+      "repeat": 1,
+      "trial": 0,
+      "engine": "simd",
+      "ms": 62.767034,
+      "rss_kib": 39740
+    },
+    {
+      "repeat": 1,
+      "trial": 1,
+      "engine": "rust",
+      "ms": 2.942086,
+      "rss_kib": 10568
+    },
+    {
+      "repeat": 1,
+      "trial": 1,
+      "engine": "wasm",
+      "ms": 70.346844,
+      "rss_kib": 39628
+    },
+    {
+      "repeat": 1,
+      "trial": 1,
+      "engine": "simd",
+      "ms": 61.80057,
+      "rss_kib": 40008
+    },
+    {
+      "repeat": 1,
+      "trial": 1,
+      "engine": "python",
+      "ms": 60.162846,
+      "rss_kib": 14976
+    },
+    {
+      "repeat": 1,
+      "trial": 2,
+      "engine": "wasm",
+      "ms": 68.1921,
+      "rss_kib": 39484
+    },
+    {
+      "repeat": 1,
+      "trial": 2,
+      "engine": "simd",
+      "ms": 62.386563,
+      "rss_kib": 40000
+    },
+    {
+      "repeat": 1,
+      "trial": 2,
+      "engine": "python",
+      "ms": 44.212308,
+      "rss_kib": 14976
+    },
+    {
+      "repeat": 1,
+      "trial": 2,
+      "engine": "rust",
+      "ms": 2.850451,
+      "rss_kib": 10568
+    },
+    {
+      "repeat": 1,
+      "trial": 3,
+      "engine": "simd",
+      "ms": 64.23042,
+      "rss_kib": 39880
+    },
+    {
+      "repeat": 1,
+      "trial": 3,
+      "engine": "python",
+      "ms": 50.281473,
+      "rss_kib": 14976
+    },
+    {
+      "repeat": 1,
+      "trial": 3,
+      "engine": "rust",
+      "ms": 2.733769,
+      "rss_kib": 10568
+    },
+    {
+      "repeat": 1,
+      "trial": 3,
+      "engine": "wasm",
+      "ms": 54.091688,
+      "rss_kib": 39900
+    },
+    {
+      "repeat": 1,
+      "trial": 4,
+      "engine": "python",
+      "ms": 60.216034,
+      "rss_kib": 14976
+    },
+    {
+      "repeat": 1,
+      "trial": 4,
+      "engine": "rust",
+      "ms": 2.778565,
+      "rss_kib": 10568
+    },
+    {
+      "repeat": 1,
+      "trial": 4,
+      "engine": "wasm",
+      "ms": 105.963576,
+      "rss_kib": 39996
+    },
+    {
+      "repeat": 1,
+      "trial": 4,
+      "engine": "simd",
+      "ms": 60.810851,
+      "rss_kib": 40008
+    },
+    {
+      "repeat": 1,
+      "trial": 5,
+      "engine": "rust",
+      "ms": 2.917119,
+      "rss_kib": 10568
+    },
+    {
+      "repeat": 1,
+      "trial": 5,
+      "engine": "wasm",
+      "ms": 57.782769,
+      "rss_kib": 39536
+    },
+    {
+      "repeat": 1,
+      "trial": 5,
+      "engine": "simd",
+      "ms": 66.332017,
+      "rss_kib": 39640
+    },
+    {
+      "repeat": 1,
+      "trial": 5,
+      "engine": "python",
+      "ms": 45.885945,
+      "rss_kib": 14976
+    },
+    {
+      "repeat": 1,
+      "trial": 6,
+      "engine": "wasm",
+      "ms": 56.032689,
+      "rss_kib": 39496
+    },
+    {
+      "repeat": 1,
+      "trial": 6,
+      "engine": "simd",
+      "ms": 56.987737,
+      "rss_kib": 39492
+    },
+    {
+      "repeat": 1,
+      "trial": 6,
+      "engine": "python",
+      "ms": 45.824394,
+      "rss_kib": 14976
+    },
+    {
+      "repeat": 1,
+      "trial": 6,
+      "engine": "rust",
+      "ms": 2.966552,
+      "rss_kib": 10568
+    },
+    {
+      "repeat": 1,
+      "trial": 7,
+      "engine": "simd",
+      "ms": 56.948224,
+      "rss_kib": 39880
+    },
+    {
+      "repeat": 1,
+      "trial": 7,
+      "engine": "python",
+      "ms": 45.614715,
+      "rss_kib": 14976
+    },
+    {
+      "repeat": 1,
+      "trial": 7,
+      "engine": "rust",
+      "ms": 3.166778,
+      "rss_kib": 10568
+    },
+    {
+      "repeat": 1,
+      "trial": 7,
+      "engine": "wasm",
+      "ms": 55.655293,
+      "rss_kib": 39728
+    },
+    {
+      "repeat": 100,
+      "trial": 0,
+      "engine": "python",
+      "ms": 60.157979,
+      "rss_kib": 14976
+    },
+    {
+      "repeat": 100,
+      "trial": 0,
+      "engine": "rust",
+      "ms": 12.031001,
+      "rss_kib": 10568
+    },
+    {
+      "repeat": 100,
+      "trial": 0,
+      "engine": "wasm",
+      "ms": 87.04977,
+      "rss_kib": 46216
+    },
+    {
+      "repeat": 100,
+      "trial": 0,
+      "engine": "simd",
+      "ms": 98.369474,
+      "rss_kib": 47688
+    },
+    {
+      "repeat": 100,
+      "trial": 1,
+      "engine": "rust",
+      "ms": 11.744219,
+      "rss_kib": 10568
+    },
+    {
+      "repeat": 100,
+      "trial": 1,
+      "engine": "wasm",
+      "ms": 74.856551,
+      "rss_kib": 47540
+    },
+    {
+      "repeat": 100,
+      "trial": 1,
+      "engine": "simd",
+      "ms": 98.681634,
+      "rss_kib": 47940
+    },
+    {
+      "repeat": 100,
+      "trial": 1,
+      "engine": "python",
+      "ms": 63.115297,
+      "rss_kib": 14976
+    },
+    {
+      "repeat": 100,
+      "trial": 2,
+      "engine": "wasm",
+      "ms": 93.150793,
+      "rss_kib": 46996
+    },
+    {
+      "repeat": 100,
+      "trial": 2,
+      "engine": "simd",
+      "ms": 94.029147,
+      "rss_kib": 47688
+    },
+    {
+      "repeat": 100,
+      "trial": 2,
+      "engine": "python",
+      "ms": 63.619555,
+      "rss_kib": 14976
+    },
+    {
+      "repeat": 100,
+      "trial": 2,
+      "engine": "rust",
+      "ms": 11.41298,
+      "rss_kib": 10568
+    },
+    {
+      "repeat": 100,
+      "trial": 3,
+      "engine": "simd",
+      "ms": 83.232726,
+      "rss_kib": 48072
+    },
+    {
+      "repeat": 100,
+      "trial": 3,
+      "engine": "python",
+      "ms": 63.62275,
+      "rss_kib": 14976
+    },
+    {
+      "repeat": 100,
+      "trial": 3,
+      "engine": "rust",
+      "ms": 12.054166,
+      "rss_kib": 10568
+    },
+    {
+      "repeat": 100,
+      "trial": 3,
+      "engine": "wasm",
+      "ms": 79.795189,
+      "rss_kib": 47608
+    },
+    {
+      "repeat": 100,
+      "trial": 4,
+      "engine": "python",
+      "ms": 65.732745,
+      "rss_kib": 14976
+    },
+    {
+      "repeat": 100,
+      "trial": 4,
+      "engine": "rust",
+      "ms": 11.788233,
+      "rss_kib": 10568
+    },
+    {
+      "repeat": 100,
+      "trial": 4,
+      "engine": "wasm",
+      "ms": 80.325391,
+      "rss_kib": 46868
+    },
+    {
+      "repeat": 100,
+      "trial": 4,
+      "engine": "simd",
+      "ms": 81.3762,
+      "rss_kib": 48200
+    },
+    {
+      "repeat": 100,
+      "trial": 5,
+      "engine": "rust",
+      "ms": 11.536612,
+      "rss_kib": 10568
+    },
+    {
+      "repeat": 100,
+      "trial": 5,
+      "engine": "wasm",
+      "ms": 78.548603,
+      "rss_kib": 46660
+    },
+    {
+      "repeat": 100,
+      "trial": 5,
+      "engine": "simd",
+      "ms": 75.231624,
+      "rss_kib": 47560
+    },
+    {
+      "repeat": 100,
+      "trial": 5,
+      "engine": "python",
+      "ms": 59.700635,
+      "rss_kib": 14976
+    },
+    {
+      "repeat": 100,
+      "trial": 6,
+      "engine": "wasm",
+      "ms": 77.756285,
+      "rss_kib": 47064
+    },
+    {
+      "repeat": 100,
+      "trial": 6,
+      "engine": "simd",
+      "ms": 76.549686,
+      "rss_kib": 48200
+    },
+    {
+      "repeat": 100,
+      "trial": 6,
+      "engine": "python",
+      "ms": 59.78512,
+      "rss_kib": 14976
+    },
+    {
+      "repeat": 100,
+      "trial": 6,
+      "engine": "rust",
+      "ms": 11.213736,
+      "rss_kib": 10568
+    },
+    {
+      "repeat": 100,
+      "trial": 7,
+      "engine": "simd",
+      "ms": 72.035204,
+      "rss_kib": 47428
+    },
+    {
+      "repeat": 100,
+      "trial": 7,
+      "engine": "python",
+      "ms": 59.636566,
+      "rss_kib": 14976
+    },
+    {
+      "repeat": 100,
+      "trial": 7,
+      "engine": "rust",
+      "ms": 11.038999,
+      "rss_kib": 10568
+    },
+    {
+      "repeat": 100,
+      "trial": 7,
+      "engine": "wasm",
+      "ms": 72.085387,
+      "rss_kib": 46648
+    }
+  ]
+}

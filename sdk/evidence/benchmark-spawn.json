@@ -1,0 +1,532 @@
+{
+  "scope": "Two distinct saved RPC packet roots; 8 rotated fresh processes per engine/condition; 100 is repeated input not new observations. Includes launch, input/output, no pack/network, Python reference; RSS posix_spawn/wait4, Linux KiB. No SDK end-to-end speed claim.",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.12.16",
+  "node": "v24.24.0",
+  "sizes": [
+    {
+      "network": "mainnet",
+      "accounts": 4,
+      "paths": 7,
+      "shared_bytes": 8550,
+      "separate_bytes": 10735,
+      "reduction_pct": 20.353982300884955
+    },
+    {
+      "network": "testnet",
+      "accounts": 1,
+      "paths": 1,
+      "shared_bytes": 2154,
+      "separate_bytes": 2154,
+      "reduction_pct": 0.0
+    }
+  ],
+  "summary": [
+    {
+      "repeat": 1,
+      "engine": "python",
+      "p50_ms": 44.757022000000006,
+      "p95_ms": 60.114836,
+      "median_rss_kib": 14976.0
+    },
+    {
+      "repeat": 1,
+      "engine": "rust",
+      "p50_ms": 1.349914,
+      "p95_ms": 1.461774,
+      "median_rss_kib": 14976.0
+    },
+    {
+      "repeat": 1,
+      "engine": "wasm",
+      "p50_ms": 62.029488,
+      "p95_ms": 94.433233,
+      "median_rss_kib": 39604.0
+    },
+    {
+      "repeat": 1,
+      "engine": "simd",
+      "p50_ms": 56.818888,
+      "p95_ms": 65.682255,
+      "median_rss_kib": 39812.0
+    },
+    {
+      "repeat": 100,
+      "engine": "python",
+      "p50_ms": 61.7890805,
+      "p95_ms": 65.530528,
+      "median_rss_kib": 15872.0
+    },
+    {
+      "repeat": 100,
+      "engine": "rust",
+      "p50_ms": 10.48641,
+      "p95_ms": 11.492157,
+      "median_rss_kib": 15872.0
+    },
+    {
+      "repeat": 100,
+      "engine": "wasm",
+      "p50_ms": 75.5145195,
+      "p95_ms": 81.75576,
+      "median_rss_kib": 47020.0
+    },
+    {
+      "repeat": 100,
+      "engine": "simd",
+      "p50_ms": 77.38941650000001,
+      "p95_ms": 98.389824,
+      "median_rss_kib": 48134.0
+    }
+  ],
+  "raw": [
+    {
+      "repeat": 1,
+      "trial": 0,
+      "engine": "python",
+      "ms": 45.230119,
+      "rss_kib": 14976
+    },
+    {
+      "repeat": 1,
+      "trial": 0,
+      "engine": "rust",
+      "ms": 1.355968,
+      "rss_kib": 14976
+    },
+    {
+      "repeat": 1,
+      "trial": 0,
+      "engine": "wasm",
+      "ms": 56.459604,
+      "rss_kib": 39748
+    },
+    {
+      "repeat": 1,
+      "trial": 0,
+      "engine": "simd",
+      "ms": 56.264015,
+      "rss_kib": 40008
+    },
+    {
+      "repeat": 1,
+      "trial": 1,
+      "engine": "rust",
+      "ms": 1.461774,
+      "rss_kib": 14976
+    },
+    {
+      "repeat": 1,
+      "trial": 1,
+      "engine": "wasm",
+      "ms": 94.433233,
+      "rss_kib": 39568
+    },
+    {
+      "repeat": 1,
+      "trial": 1,
+      "engine": "simd",
+      "ms": 59.210394,
+      "rss_kib": 40004
+    },
+    {
+      "repeat": 1,
+      "trial": 1,
+      "engine": "python",
+      "ms": 60.078782,
+      "rss_kib": 14976
+    },
+    {
+      "repeat": 1,
+      "trial": 2,
+      "engine": "wasm",
+      "ms": 74.996653,
+      "rss_kib": 39584
+    },
+    {
+      "repeat": 1,
+      "trial": 2,
+      "engine": "simd",
+      "ms": 56.352316,
+      "rss_kib": 39624
+    },
+    {
+      "repeat": 1,
+      "trial": 2,
+      "engine": "python",
+      "ms": 60.114836,
+      "rss_kib": 14976
+    },
+    {
+      "repeat": 1,
+      "trial": 2,
+      "engine": "rust",
+      "ms": 1.413884,
+      "rss_kib": 14976
+    },
+    {
+      "repeat": 1,
+      "trial": 3,
+      "engine": "simd",
+      "ms": 65.682255,
+      "rss_kib": 39500
+    },
+    {
+      "repeat": 1,
+      "trial": 3,
+      "engine": "python",
+      "ms": 42.357906,
+      "rss_kib": 14976
+    },
+    {
+      "repeat": 1,
+      "trial": 3,
+      "engine": "rust",
+      "ms": 1.316345,
+      "rss_kib": 14976
+    },
+    {
+      "repeat": 1,
+      "trial": 3,
+      "engine": "wasm",
+      "ms": 57.286969,
+      "rss_kib": 39604
+    },
+    {
+      "repeat": 1,
+      "trial": 4,
+      "engine": "python",
+      "ms": 43.459349,
+      "rss_kib": 14976
+    },
+    {
+      "repeat": 1,
+      "trial": 4,
+      "engine": "rust",
+      "ms": 1.382923,
+      "rss_kib": 14976
+    },
+    {
+      "repeat": 1,
+      "trial": 4,
+      "engine": "wasm",
+      "ms": 66.772007,
+      "rss_kib": 39648
+    },
+    {
+      "repeat": 1,
+      "trial": 4,
+      "engine": "simd",
+      "ms": 57.061495,
+      "rss_kib": 39748
+    },
+    {
+      "repeat": 1,
+      "trial": 5,
+      "engine": "rust",
+      "ms": 1.233127,
+      "rss_kib": 14976
+    },
+    {
+      "repeat": 1,
+      "trial": 5,
+      "engine": "wasm",
+      "ms": 81.659759,
+      "rss_kib": 39496
+    },
+    {
+      "repeat": 1,
+      "trial": 5,
+      "engine": "simd",
+      "ms": 58.10978,
+      "rss_kib": 40012
+    },
+    {
+      "repeat": 1,
+      "trial": 5,
+      "engine": "python",
+      "ms": 48.50813,
+      "rss_kib": 14976
+    },
+    {
+      "repeat": 1,
+      "trial": 6,
+      "engine": "wasm",
+      "ms": 52.238328,
+      "rss_kib": 39604
+    },
+    {
+      "repeat": 1,
+      "trial": 6,
+      "engine": "simd",
+      "ms": 56.576281,
+      "rss_kib": 39876
+    },
+    {
+      "repeat": 1,
+      "trial": 6,
+      "engine": "python",
+      "ms": 42.904121,
+      "rss_kib": 14976
+    },
+    {
+      "repeat": 1,
+      "trial": 6,
+      "engine": "rust",
+      "ms": 1.276481,
+      "rss_kib": 14976
+    },
+    {
+      "repeat": 1,
+      "trial": 7,
+      "engine": "simd",
+      "ms": 54.909233,
+      "rss_kib": 39732
+    },
+    {
+      "repeat": 1,
+      "trial": 7,
+      "engine": "python",
+      "ms": 44.283925,
+      "rss_kib": 14976
+    },
+    {
+      "repeat": 1,
+      "trial": 7,
+      "engine": "rust",
+      "ms": 1.34386,
+      "rss_kib": 14976
+    },
+    {
+      "repeat": 1,
+      "trial": 7,
+      "engine": "wasm",
+      "ms": 49.150467,
+      "rss_kib": 39656
+    },
+    {
+      "repeat": 100,
+      "trial": 0,
+      "engine": "python",
+      "ms": 58.806978,
+      "rss_kib": 15872
+    },
+    {
+      "repeat": 100,
+      "trial": 0,
+      "engine": "rust",
+      "ms": 10.257747,
+      "rss_kib": 15872
+    },
+    {
+      "repeat": 100,
+      "trial": 0,
+      "engine": "wasm",
+      "ms": 75.471684,
+      "rss_kib": 47508
+    },
+    {
+      "repeat": 100,
+      "trial": 0,
+      "engine": "simd",
+      "ms": 74.319069,
+      "rss_kib": 47800
+    },
+    {
+      "repeat": 100,
+      "trial": 1,
+      "engine": "rust",
+      "ms": 11.221607,
+      "rss_kib": 15872
+    },
+    {
+      "repeat": 100,
+      "trial": 1,
+      "engine": "wasm",
+      "ms": 74.579519,
+      "rss_kib": 47660
+    },
+    {
+      "repeat": 100,
+      "trial": 1,
+      "engine": "simd",
+      "ms": 79.016042,
+      "rss_kib": 48068
+    },
+    {
+      "repeat": 100,
+      "trial": 1,
+      "engine": "python",
+      "ms": 61.113281,
+      "rss_kib": 15872
+    },
+    {
+      "repeat": 100,
+      "trial": 2,
+      "engine": "wasm",
+      "ms": 79.549092,
+      "rss_kib": 47136
+    },
+    {
+      "repeat": 100,
+      "trial": 2,
+      "engine": "simd",
+      "ms": 88.792791,
+      "rss_kib": 48412
+    },
+    {
+      "repeat": 100,
+      "trial": 2,
+      "engine": "python",
+      "ms": 64.866654,
+      "rss_kib": 15872
+    },
+    {
+      "repeat": 100,
+      "trial": 2,
+      "engine": "rust",
+      "ms": 11.492157,
+      "rss_kib": 15872
+    },
+    {
+      "repeat": 100,
+      "trial": 3,
+      "engine": "simd",
+      "ms": 74.495789,
+      "rss_kib": 48200
+    },
+    {
+      "repeat": 100,
+      "trial": 3,
+      "engine": "python",
+      "ms": 65.530528,
+      "rss_kib": 15872
+    },
+    {
+      "repeat": 100,
+      "trial": 3,
+      "engine": "rust",
+      "ms": 11.265313,
+      "rss_kib": 15872
+    },
+    {
+      "repeat": 100,
+      "trial": 3,
+      "engine": "wasm",
+      "ms": 80.292068,
+      "rss_kib": 46796
+    },
+    {
+      "repeat": 100,
+      "trial": 4,
+      "engine": "python",
+      "ms": 61.439708,
+      "rss_kib": 15872
+    },
+    {
+      "repeat": 100,
+      "trial": 4,
+      "engine": "rust",
+      "ms": 10.548266,
+      "rss_kib": 15872
+    },
+    {
+      "repeat": 100,
+      "trial": 4,
+      "engine": "wasm",
+      "ms": 81.75576,
+      "rss_kib": 47640
+    },
+    {
+      "repeat": 100,
+      "trial": 4,
+      "engine": "simd",
+      "ms": 76.927929,
+      "rss_kib": 48200
+    },
+    {
+      "repeat": 100,
+      "trial": 5,
+      "engine": "rust",
+      "ms": 10.38217,
+      "rss_kib": 15872
+    },
+    {
+      "repeat": 100,
+      "trial": 5,
+      "engine": "wasm",
+      "ms": 75.557355,
+      "rss_kib": 46212
+    },
+    {
+      "repeat": 100,
+      "trial": 5,
+      "engine": "simd",
+      "ms": 98.389824,
+      "rss_kib": 48204
+    },
+    {
+      "repeat": 100,
+      "trial": 5,
+      "engine": "python",
+      "ms": 60.198829,
+      "rss_kib": 15872
+    },
+    {
+      "repeat": 100,
+      "trial": 6,
+      "engine": "wasm",
+      "ms": 74.374301,
+      "rss_kib": 46904
+    },
+    {
+      "repeat": 100,
+      "trial": 6,
+      "engine": "simd",
+      "ms": 69.415478,
+      "rss_kib": 47672
+    },
+    {
+      "repeat": 100,
+      "trial": 6,
+      "engine": "python",
+      "ms": 64.515741,
+      "rss_kib": 15872
+    },
+    {
+      "repeat": 100,
+      "trial": 6,
+      "engine": "rust",
+      "ms": 10.424554,
+      "rss_kib": 15872
+    },
+    {
+      "repeat": 100,
+      "trial": 7,
+      "engine": "simd",
+      "ms": 77.850904,
+      "rss_kib": 47300
+    },
+    {
+      "repeat": 100,
+      "trial": 7,
+      "engine": "python",
+      "ms": 62.138453,
+      "rss_kib": 15872
+    },
+    {
+      "repeat": 100,
+      "trial": 7,
+      "engine": "rust",
+      "ms": 10.152076,
+      "rss_kib": 15872
+    },
+    {
+      "repeat": 100,
+      "trial": 7,
+      "engine": "wasm",
+      "ms": 72.57859,
+      "rss_kib": 46280
+    }
+  ]
+}

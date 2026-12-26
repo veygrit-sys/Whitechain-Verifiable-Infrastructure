@@ -1,0 +1,9 @@
+{
+  "chainId": 1875,
+  "block": "0x3596611",
+  "status": "root-verified",
+  "engine": "rust",
+  "accounts": 4,
+  "packetBytes": 8346,
+  "panelBytes": 204
+}

@@ -1,0 +1,20 @@
+✔ mainnet local RPC → packing → four engines (320.869068ms)
+✔ testnet local RPC → packing → four engines (267.863189ms)
+✔ all 15 mainnet subsets across Python and Rust (467.944358ms)
+✔ canonical panel and reference root binding (61.200035ms)
+✔ malformed packet truncation/trailing/corruption (85.935911ms)
+✔ altered RPC balance, slot, node and mismatched account (113.675732ms)
+✔ duplicate, overlimit, unsafe slot and zero-size input rejected (0.364768ms)
+✔ wrong chain, ID, error and RPC unavailable (1.47947ms)
+✔ changed block and wrong response account (1.017179ms)
+✔ recovery: committed external trust, cache miss, network mismatch, stale and fallback (32.492596ms)
+✔ no external finalized/committed trust means withheld (0.343906ms)
+✔ HTTPS transport denies transaction, sets redirect policy and limits response (mock only) (6.243341ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 12
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1550.817296

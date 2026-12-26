@@ -1,5 +1,7 @@
 # Whitechain Verifiable Infrastructure
 
+[Private SDK alpha 0.1.0-alpha.1 — setup, tested engines and limits](sdk/README.md) · [Fresh validation and raw measurements](sdk/AUDIT.md). No production or independent finality claim.
+
 [Whitechain-specific follow-up and verification limits](research/wc2/README.md) · [WCQ-301–600](research/wc2/additional.tsv) · [Original WCQ-001–300](research/questions.tsv). The 600 entries are research tasks. Shared results count once. The new timing experiment covers in-memory account lookup only.
 
 Independent research and development of a lightweight, verifiable infrastructure SDK for Whitechain, an Ethereum L2 built on the OP Stack. This project is not an official Whitechain or WhiteBIT product.
