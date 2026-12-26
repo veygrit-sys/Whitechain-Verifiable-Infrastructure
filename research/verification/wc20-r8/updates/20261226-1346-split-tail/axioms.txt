@@ -1,0 +1,2 @@
+'uniqueRange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'splitUpdate' depends on axioms: [propext]

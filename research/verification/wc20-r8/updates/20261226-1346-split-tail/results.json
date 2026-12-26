@@ -1,0 +1,1 @@
+{"split_replay_conditions": 98304, "stale_cutover_mismatches": 48384, "measurement": {"base_keys": 120000, "updates": 5000, "lookup_queries": 8192, "median_ns": {"stage": 846231.5, "materialize": 2904505.0, "lookup_overlay": 8150936.5, "lookup_single": 3140377.5}, "python_peak_bytes": {"stage": 221336, "materialize": 6291720, "lookup_overlay": 67280, "lookup_single": 67272}}}
