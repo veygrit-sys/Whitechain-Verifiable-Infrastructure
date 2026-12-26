@@ -1,0 +1,4 @@
+pairs 1953 input 153649009 output 3491964
+r4/target/release/reader match
+w-simd128.wasm match
+w+simd128.wasm match
