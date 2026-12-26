@@ -1,0 +1,2 @@
+read=501322 distinct=500320 bytes=10006400
+full-width external sort 501322 500320 exact, both endpoints included
