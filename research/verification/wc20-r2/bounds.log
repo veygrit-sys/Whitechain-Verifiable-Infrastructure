@@ -1,0 +1,5 @@
+'WC.lossless' depends on axioms: [propext]
+'WC.insufficient' does not depend on any axioms
+'WC.preserve' depends on axioms: [propext]
+'WC.clock' does not depend on any axioms
+'WC.unionCost' does not depend on any axioms
