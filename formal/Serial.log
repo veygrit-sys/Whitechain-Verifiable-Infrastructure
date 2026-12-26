@@ -1,0 +1,5 @@
+'Retry.sqlRefines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Retry.cutRefines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Retry.traceRefines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Retry.project' depends on axioms: [propext]
+'Retry.safeHistory' depends on axioms: [propext, Classical.choice, Quot.sound]
