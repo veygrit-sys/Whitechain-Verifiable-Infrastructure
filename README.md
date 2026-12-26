@@ -1,5 +1,7 @@
 # Whitechain Verifiable Infrastructure
 
+[R7 resident Rust SDK and conditional Ethereum checkpoint verification](research/verification/wc20-r7/README.md) · [600 IDs](research/verification/wc20-r7/coverage.tsv). Primary offline joint target 55/60, secondary 38/42. Stability and full implementation proof remain open. A checkpoint-based Ethereum witness binds 100 earlier claims to deployed code, with game eligibility still unverified.
+
 [R6 mainnet expansion and batch SDK](research/verification/wc20-r6/README.md) · [600-ID evidence routing](research/verification/wc20-r6/coverage.tsv). 10,000 linked summaries, 11,100 proof paths, 102,250 same-panel pairs, 1,000 paid receipts and 100 older outputs across separate cohorts. No independent L1 authentication. Joint 20×/90% target unmet in all 66 paired offline SDK trials.
 
 [Round 1 v3 — 36-page bilingual color PDFs, editable PowerPoint and chart data](pitch/round-1/v3/README.md) · private technical partnership proposal, updated 2026-12-26 JST.
