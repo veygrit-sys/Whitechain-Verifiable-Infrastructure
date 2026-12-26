@@ -1,0 +1,30 @@
+read=0 distinct=0 bytes=0
+5.461913 1124
+seen=0 panels=0 resumed_at=0
+1.035621 1124
+read=2 distinct=1 bytes=20
+3.665914 1124
+seen=1 panels=1 resumed_at=0
+1.034610 1124
+read=64 distinct=63 bytes=1260
+3.862503 1124
+seen=63 panels=1 resumed_at=0
+1.126885 1092
+read=65 distinct=64 bytes=1280
+3.790117 1124
+seen=64 panels=1 resumed_at=0
+0.993809 1124
+read=66 distinct=65 bytes=1300
+4.048847 1124
+seen=65 panels=2 resumed_at=0
+0.989494 1116
+read=130 distinct=129 bytes=2580
+2.576064 1124
+seen=129 panels=3 resumed_at=64
+1.039157 1124
+read=10000001 distinct=10000000 bytes=200000000
+2940.761077 5996
+seen=10000000 panels=156250 resumed_at=5000000
+218.541659 1124
+Error: Error { kind: UnexpectedEof, message: "failed to fill whole buffer" }
+partial key failed before publication
