@@ -1,0 +1,5 @@
+'WC2.revoke' depends on axioms: [propext]
+'WC2.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WC2.stale' depends on axioms: [propext]
+'WC2.conserved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WC2.gate' depends on axioms: [propext]
