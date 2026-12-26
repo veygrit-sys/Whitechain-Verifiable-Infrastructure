@@ -1,0 +1,4 @@
+
+[[bin]]
+name="mask"
+path="mask.rs"
