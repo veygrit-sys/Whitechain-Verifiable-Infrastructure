@@ -29,3 +29,18 @@ Lean 4.30.0 で lean formal/Retry.lean を実行。boundKey（登録済みIDの�
 [別プロセス競合](../benchmarks/race.py) はルートで python3 benchmarks/race.py を実行。既存 restart.py の pay を使用。2プロセスで100 IDを各4と5で競合させ、受理100・競合100。今回の勝者は4が48件、5が52件、残高48。勝者の分布は実行依存。全応答と再読した記録・残高の一致を検査。元の停止3条件、1,024列も再実行成功。
 
 単一資産、正整数、入金なし。SQLiteの原子性そのもの、任意の実並行履歴の逐次化、実装への完全な精緻化は未証明。次は競合と停止の同時試験、応答区分を含む対応証明。
+
+## WCE-03 / WCE-10　競合と停止の同時試験
+
+[Serial.lean](../formal/Serial.lean) の sqlRefines は行リストから残高とID別の金額への写像を使い、正整数要求に対する表操作と関数仕様の状態・応答一致を証明する。cutRefines は確定前に消失する操作と確定後に応答のみ失う操作を区別。traceRefines は任意の有限の処理元数 n と任意長の直列化済みイベント列について終状態と全応答の一致を証明。project は確定前停止を除いた逐次履歴へ射影。safeHistory は受理IDの一意性と残高保存を導出。[公理](../formal/Serial.log) は propext, Classical.choice, Quot.sound の範囲。
+
+処理元の番号は状態遷移に影響しない。直列化可能性、確定前の全取消、確定後の耐久性を仮定。単一資産、初期台帳に重複キーなし、正整数、SQLiteの整数範囲内。Python処理系やSQLite内部の証明、任意スケジュールの線形化、停電やディスク障害、タイムアウト応答の扱いは未完。
+
+Linux、Lean 4.30.0、Python 3.12、SQLite 3.55.0。ルートから実行。
+
+```sh
+(cd formal && export LEAN_PATH=. && lean -o Retry.olean Retry.lean && lean -o History.olean History.lean && lean -o Serial.olean Serial.lean && lean Replay.lean)
+python3 benchmarks/interleave.py
+```
+
+[試験](../benchmarks/interleave.py) は restart.py の pay をラップし、BEGIN IMMEDIATE 成功直後に取得順を記録。各試験で後続全員の SQLITE_BUSY を先に確認。2/4/8/16プロセスで挿入後・減算後・確定後応答前の3点で先頭をSIGKILL。確定後はロック解放済みのため後続処理が先に進む場合もある。再接続して整合性検査後、再送・残高不足・別IDを試験。[保存履歴](../benchmarks/interleave.json) は12試験、126イベント（応答喪失12、受理20、競合45、残高不足12、再送37）。[Lean実行器](../formal/Replay.lean) で処理元を省いた同じ取得順を再生し、全結果と48断面の残高・全記録が一致。喪失は注入した停止に基づく分類。null は断面未観測。勝者と件数は再実行で変動し得る。既存の停止3件、全1,024列、競合100 IDも回帰成功。実チェーン通信なし。
