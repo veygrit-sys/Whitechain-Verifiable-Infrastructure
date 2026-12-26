@@ -1,0 +1,7 @@
+'Retry.persists' depends on axioms: [propext]
+'Retry.freshLog' depends on axioms: [propext]
+'Retry.uniqueLog' depends on axioms: [propext]
+'Retry.sumBalance' depends on axioms: [propext, Quot.sound]
+'Retry.replaySuffix' depends on axioms: [propext]
+'Retry.allRetries' depends on axioms: [propext]
+'Retry.conflictOrder' does not depend on any axioms
