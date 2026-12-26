@@ -3,7 +3,7 @@ CI01	OPEN	NOT_RUN	verification/wc20-r7/README.md	Pin official and strong residen
 CI02	PARTIAL	NOT_RUN	verification/wc20-r7/results.jsonl;verification/wc20-r7/extra.jsonl	Profile startup, allocation and queue imbalance; same resident lifecycle	Every paired trial >=20x, identical output
 CI03	PARTIAL	NOT_RUN	verification/wc20-r7/README.md;verification/wc20-r6/README.md	Measure whole process RSS and streaming buffers	Every CI02 trial >=90% process-tree RSS reduction jointly
 CI04	CONDITIONAL	NOT_RUN	verification/wc20-r7/README.md	Independent checkpoint provenance and separate L2 eligibility gates	Authenticated anchor plus verified consensus and required L2 commitments
-CI05	PARTIAL	2026-12-27	improvement-runs/20261227-0150-CI05/README.md	Prove parser and writer correspondence and require byte identity for byte-level claims	Compiled no-placeholder proof with explicit implementation refinement boundary
+CI05	PARTIAL	2026-12-27	improvement-runs/20261227-0250-CI05/README.md	Audit observation assumptions and match the Lean window to real validation data	Compiled no-placeholder proof with explicit implementation refinement boundary
 CI06	PARTIAL	NOT_RUN	../sdk/README.md	Audit dependencies and minimal offline setup with parity	Clean authorized setup and equivalent full checks
 CI07	PARTIAL	2026-12-27	improvement-runs/20261227-0050-CI07/README.md	Check offline setup from minimal clean authorized checkout and pin Python and Node in README	Reproducible commands; accurate output and limitations
 CI08	OPEN	NOT_RUN	REVIEW.md;verification/wc20-r7/README.md	Map original IDs to exact existing theorem and OSS version	Primary-source and two-way equivalence/explicit separating example; novelty bounded
