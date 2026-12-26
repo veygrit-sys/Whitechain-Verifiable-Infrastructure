@@ -1,0 +1,137 @@
+chart,label,series,value,unit,source_path,status
+decoder,quiet x1,python,27.581577,ms,research/verification/wc20-r5/bench.jsonl,measured
+rss,quiet x1,python,9856.0,KiB,research/verification/wc20-r5/bench.jsonl,measured
+decoder,quiet x1,rust,3.60403,ms,research/verification/wc20-r5/bench.jsonl,measured
+rss,quiet x1,rust,1104.0,KiB,research/verification/wc20-r5/bench.jsonl,measured
+decoder,quiet x1,fast,2.662173,ms,research/verification/wc20-r5/bench.jsonl,measured
+rss,quiet x1,fast,1108.0,KiB,research/verification/wc20-r5/bench.jsonl,measured
+decoder,quiet x1,fw,64.935804,ms,research/verification/wc20-r5/bench.jsonl,measured
+rss,quiet x1,fw,46684.0,KiB,research/verification/wc20-r5/bench.jsonl,measured
+decoder,quiet x1,fs,67.665768,ms,research/verification/wc20-r5/bench.jsonl,measured
+rss,quiet x1,fs,46916.0,KiB,research/verification/wc20-r5/bench.jsonl,measured
+decoder,quiet x10,python,86.652229,ms,research/verification/wc20-r5/bench.jsonl,measured
+rss,quiet x10,python,9856.0,KiB,research/verification/wc20-r5/bench.jsonl,measured
+decoder,quiet x10,rust,27.758418,ms,research/verification/wc20-r5/bench.jsonl,measured
+rss,quiet x10,rust,1088.0,KiB,research/verification/wc20-r5/bench.jsonl,measured
+decoder,quiet x10,fast,15.865511,ms,research/verification/wc20-r5/bench.jsonl,measured
+rss,quiet x10,fast,1104.0,KiB,research/verification/wc20-r5/bench.jsonl,measured
+decoder,quiet x10,fw,90.668539,ms,research/verification/wc20-r5/bench.jsonl,measured
+rss,quiet x10,fw,47456.0,KiB,research/verification/wc20-r5/bench.jsonl,measured
+decoder,quiet x10,fs,91.845325,ms,research/verification/wc20-r5/bench.jsonl,measured
+rss,quiet x10,fs,47944.0,KiB,research/verification/wc20-r5/bench.jsonl,measured
+decoder,active x1,python,25.705832,ms,research/verification/wc20-r5/active.jsonl,measured
+rss,active x1,python,9984.0,KiB,research/verification/wc20-r5/active.jsonl,measured
+decoder,active x1,rust,2.032906,ms,research/verification/wc20-r5/active.jsonl,measured
+rss,active x1,rust,1104.0,KiB,research/verification/wc20-r5/active.jsonl,measured
+decoder,active x1,fast,1.762969,ms,research/verification/wc20-r5/active.jsonl,measured
+rss,active x1,fast,1104.0,KiB,research/verification/wc20-r5/active.jsonl,measured
+decoder,active x1,fw,62.348533,ms,research/verification/wc20-r5/active.jsonl,measured
+rss,active x1,fw,43184.0,KiB,research/verification/wc20-r5/active.jsonl,measured
+decoder,active x1,fs,68.663469,ms,research/verification/wc20-r5/active.jsonl,measured
+rss,active x1,fs,43844.0,KiB,research/verification/wc20-r5/active.jsonl,measured
+decoder,active x10,python,59.654958,ms,research/verification/wc20-r5/active.jsonl,measured
+rss,active x10,python,10112.0,KiB,research/verification/wc20-r5/active.jsonl,measured
+decoder,active x10,rust,11.475572,ms,research/verification/wc20-r5/active.jsonl,measured
+rss,active x10,rust,1104.0,KiB,research/verification/wc20-r5/active.jsonl,measured
+decoder,active x10,fast,8.987716,ms,research/verification/wc20-r5/active.jsonl,measured
+rss,active x10,fast,1104.0,KiB,research/verification/wc20-r5/active.jsonl,measured
+decoder,active x10,fw,78.003193,ms,research/verification/wc20-r5/active.jsonl,measured
+rss,active x10,fw,46968.0,KiB,research/verification/wc20-r5/active.jsonl,measured
+decoder,active x10,fs,76.741059,ms,research/verification/wc20-r5/active.jsonl,measured
+rss,active x10,fs,47748.0,KiB,research/verification/wc20-r5/active.jsonl,measured
+sdk,quiet single full packet,python,30.572094000000106,ms,research/verification/wc20-r5/sdk.json,measured
+sdk,quiet single full packet,rust,32.4962800000003,ms,research/verification/wc20-r5/sdk.json,measured
+sdk,quiet single full packet,wasm,88.45045099999993,ms,research/verification/wc20-r5/sdk.json,measured
+sdk,quiet single full packet,simd,91.6530160000002,ms,research/verification/wc20-r5/sdk.json,measured
+cross-root,quiet,pairs,4950,count,research/verification/wc20-r5/pairs.log,measured
+cross-root,quiet,full,21972136,B,research/verification/wc20-r5/pairs.log,measured
+cross-root,quiet,delta,1087660,B,research/verification/wc20-r5/pairs.log,measured
+cross-root,quiet,reduction,95.04982128273737,%,research/verification/wc20-r5/pairs.log,measured
+cross-root,active,pairs,780,count,research/verification/wc20-r5/active.log,measured
+cross-root,active,full,3462738,B,research/verification/wc20-r5/active.log,measured
+cross-root,active,delta,687000,B,research/verification/wc20-r5/active.log,measured
+cross-root,active,reduction,80.16020848242056,%,research/verification/wc20-r5/active.log,measured
+shared,mainnet,shared_bytes,8550,B,sdk/evidence/benchmark.json,measured
+shared,mainnet,separate_bytes,10735,B,sdk/evidence/benchmark.json,measured
+shared,mainnet,reduction_pct,20.353982300884955,%,sdk/evidence/benchmark.json,measured
+shared,mainnet,accounts,4,count,sdk/evidence/benchmark.json,measured
+shared,mainnet,paths,7,count,sdk/evidence/benchmark.json,measured
+shared,testnet,shared_bytes,2154,B,sdk/evidence/benchmark.json,measured
+shared,testnet,separate_bytes,2154,B,sdk/evidence/benchmark.json,measured
+shared,testnet,reduction_pct,0.0,%,sdk/evidence/benchmark.json,measured
+shared,testnet,accounts,1,count,sdk/evidence/benchmark.json,measured
+shared,testnet,paths,1,count,sdk/evidence/benchmark.json,measured
+funding,M1,request,130000,USD,Notion Round 1,proposed
+funding,M2,request,50000,USD,Notion Round 1,proposed
+funding,M3,request,40000,USD,Notion Round 1,proposed
+funding,M4,request,30000,USD,Notion Round 1,proposed
+budget,state proofs,allocation,45000,USD,Notion Round 1,proposed
+budget,recovery,allocation,40000,USD,Notion Round 1,proposed
+budget,RPC,allocation,35000,USD,Notion Round 1,proposed
+budget,Rust/WASM/SDK,allocation,40000,USD,Notion Round 1,proposed
+budget,formal,allocation,30000,USD,Notion Round 1,proposed
+budget,security,allocation,25000,USD,Notion Round 1,proposed
+budget,benchmark,allocation,20000,USD,Notion Round 1,proposed
+budget,documentation,allocation,15000,USD,Notion Round 1,proposed
+alpha-engine,repeat 1,python p50_ms,41.138769999999994,ms,sdk/evidence/benchmark.json,measured
+alpha-engine,repeat 1,python p95_ms,66.668966,ms,sdk/evidence/benchmark.json,measured
+alpha-engine,repeat 1,python median_rss_kib,14720.0,KiB,sdk/evidence/benchmark.json,measured
+alpha-engine,repeat 1,rust p50_ms,1.087723,ms,sdk/evidence/benchmark.json,measured
+alpha-engine,repeat 1,rust p95_ms,1.315709,ms,sdk/evidence/benchmark.json,measured
+alpha-engine,repeat 1,rust median_rss_kib,1094.0,KiB,sdk/evidence/benchmark.json,measured
+alpha-engine,repeat 1,wasm p50_ms,57.591291999999996,ms,sdk/evidence/benchmark.json,measured
+alpha-engine,repeat 1,wasm p95_ms,109.896528,ms,sdk/evidence/benchmark.json,measured
+alpha-engine,repeat 1,wasm median_rss_kib,39606.0,KiB,sdk/evidence/benchmark.json,measured
+alpha-engine,repeat 1,simd p50_ms,60.445603500000004,ms,sdk/evidence/benchmark.json,measured
+alpha-engine,repeat 1,simd p95_ms,77.524715,ms,sdk/evidence/benchmark.json,measured
+alpha-engine,repeat 1,simd median_rss_kib,39876.0,KiB,sdk/evidence/benchmark.json,measured
+alpha-engine,repeat 100,python p50_ms,59.0792145,ms,sdk/evidence/benchmark.json,measured
+alpha-engine,repeat 100,python p95_ms,61.899907,ms,sdk/evidence/benchmark.json,measured
+alpha-engine,repeat 100,python median_rss_kib,14720.0,KiB,sdk/evidence/benchmark.json,measured
+alpha-engine,repeat 100,rust p50_ms,9.9954405,ms,sdk/evidence/benchmark.json,measured
+alpha-engine,repeat 100,rust p95_ms,11.780713,ms,sdk/evidence/benchmark.json,measured
+alpha-engine,repeat 100,rust median_rss_kib,1106.0,KiB,sdk/evidence/benchmark.json,measured
+alpha-engine,repeat 100,wasm p50_ms,73.8258875,ms,sdk/evidence/benchmark.json,measured
+alpha-engine,repeat 100,wasm p95_ms,78.584927,ms,sdk/evidence/benchmark.json,measured
+alpha-engine,repeat 100,wasm median_rss_kib,46676.0,KiB,sdk/evidence/benchmark.json,measured
+alpha-engine,repeat 100,simd p50_ms,76.64997,ms,sdk/evidence/benchmark.json,measured
+alpha-engine,repeat 100,simd p95_ms,81.465752,ms,sdk/evidence/benchmark.json,measured
+alpha-engine,repeat 100,simd median_rss_kib,47940.0,KiB,sdk/evidence/benchmark.json,measured
+cross-root,active immediate subset,pairs,20,count,research/verification/wc20-r5/active.log,measured
+cross-root,active immediate subset,full,88766,B,research/verification/wc20-r5/active.log,measured
+cross-root,active immediate subset,delta,11450,B,research/verification/wc20-r5/active.log,measured
+cross-root,active immediate subset,reduction,87.10091701777708,%,research/verification/wc20-r5/active.log,measured
+alpha-status,Node groups pass,count,12,count,sdk/AUDIT.md,measured
+alpha-status,direct fault cases rejected,count,12,count,sdk/AUDIT.md,measured
+alpha-status,mainnet nonempty subsets,count,15,count,sdk/AUDIT.md,measured
+alpha-status,earlier Lean abstract lemmas,count,20,count,sdk/AUDIT.md,measured
+corpus,block summaries,count,1000,count,research/verification/wc20-r5/README.md,measured
+corpus,links,count,999,count,research/verification/wc20-r5/README.md,measured
+corpus,quiet roots,count,100,count,research/verification/wc20-r5/README.md,measured
+corpus,active roots,count,40,count,research/verification/wc20-r5/README.md,measured
+corpus,account paths,count,280,count,research/verification/wc20-r5/README.md,measured
+corpus,storage paths,count,140,count,research/verification/wc20-r5/README.md,measured
+corpus,RPC proof responses,count,280,count,research/verification/wc20-r5/README.md,measured
+corpus,full headers,count,100,count,research/verification/wc20-r5/README.md,measured
+corpus,changes in active pairs,count,776,count,research/verification/wc20-r5/README.md,measured
+corpus,distinct active answers,count,36,count,research/verification/wc20-r5/README.md,measured
+corpus,immediate pairs,count,20,count,research/verification/wc20-r5/README.md,measured
+corpus,native simultaneous pass,count,0,count,research/verification/wc20-r5/README.md,measured
+corpus,paired trials per baseline,count,28,count,research/verification/wc20-r5/README.md,measured
+corpus,fee matches,count,20,count,research/verification/wc20-r5/README.md,measured
+corpus,older root checks,count,10,count,research/verification/wc20-r5/README.md,measured
+corpus,Lean declarations,count,5,count,research/verification/wc20-r5/README.md,measured
+corpus,research tasks,count,600,count,research/verification/wc20-r5/README.md,measured
+corpus,coverage rows,count,86,count,research/verification/wc20-r5/README.md,measured
+recovery,valid cache,cases,2500,count,research/verification/wc20-r5/README.md,measured
+recovery,absent,cases,2500,count,research/verification/wc20-r5/README.md,measured
+recovery,wrong root,cases,2500,count,research/verification/wc20-r5/README.md,measured
+recovery,truncated,cases,2500,count,research/verification/wc20-r5/README.md,measured
+long,R4,elapsed,27.646644324,s,research/verification/wc20-r5/long.log,measured
+long,R4,rss,1140,KiB,research/verification/wc20-r5/long.log,measured
+long,R5,elapsed,19.670287155,s,research/verification/wc20-r5/long.log,measured
+long,R5,rss,1136,KiB,research/verification/wc20-r5/long.log,measured
+gates,speed,target,2,x,Notion Round 1,proposed
+gates,RSS reduction,target,75,%,Notion Round 1,proposed
+gates,shared bytes reduction,target,15,%,Notion Round 1,proposed
+gates,finite correctness,target,100,%,Notion Round 1,proposed

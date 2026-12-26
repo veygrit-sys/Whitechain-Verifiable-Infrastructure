@@ -1,0 +1,10 @@
+file	original_path	git_blob
+r5-quiet.jsonl	research/verification/wc20-r5/bench.jsonl	8627c6fc716333cd57a9b5ef503760121d452974
+r5-active.jsonl	research/verification/wc20-r5/active.jsonl	3e992ca455f79bf7ffd51c2830365e474093c10e
+r5-status.log	research/verification/wc20-r5/status.log	fdf685d38e15f4132fbe8d4dc2b664ca5a532790
+r5-long.log	research/verification/wc20-r5/long.log	93f7f34f341f424e90599793acf5539aa8b2aae6
+r5-sdk.json	research/verification/wc20-r5/sdk.json	21fa4208a963bb07260b145d3dfad39924dcc9fc
+r5-pairs.log	research/verification/wc20-r5/pairs.log	1808614934f80557cd1837d8a34e00380090849b
+r5-active.log	research/verification/wc20-r5/active.log	8fa084e411621975acb0961c346fd51d3424c1b2
+alpha-benchmark.json	sdk/evidence/benchmark.json	de60f6f461ae100ed9e81a8008de1dbc07248962
+alpha-sdk-benchmark.json	sdk/evidence/sdk-benchmark.json	d29c425183b26f3a3aa2e86b61974c9b8a204be9

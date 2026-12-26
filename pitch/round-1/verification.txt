@@ -1,0 +1,3 @@
+EN 18 pages; 960x540; text bounds; key values; PPTX package: PASS
+JA 18 pages; 960x540; text bounds; key values; PPTX package: PASS
+9 source blob integrity checks: PASS

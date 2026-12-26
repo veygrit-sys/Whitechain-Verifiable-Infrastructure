@@ -1,0 +1,2 @@
+r4/target/release/reader 1000000 frames 808625000 B input 165000000 B output ms KiB 27646.644324 1140
+fast/target/release/reader 1000000 frames 808625000 B input 165000000 B output ms KiB 19670.287155 1136

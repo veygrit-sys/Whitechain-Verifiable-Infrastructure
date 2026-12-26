@@ -1,5 +1,7 @@
 # Whitechain Verifiable Infrastructure
 
+[Round 1 bilingual pitch deck — color PDFs, editable PowerPoint and chart data](pitch/round-1/README.md) · private technical partnership proposal, updated 2026-12-26 JST.
+
 [R5 mainnet corpus, measurements and limits](research/verification/wc20-r5/README.md) · [600-ID coverage](research/verification/wc20-r5/coverage.tsv). 1,000 linked mainnet block summaries, 140 proof-bearing roots across two cohorts, 5,730 within-cohort pairs. No independent L1 finality or joint 20x/90% result.
 
 [Private SDK alpha 0.1.0-alpha.1 — setup, tested engines and limits](sdk/README.md) · [Fresh validation and raw measurements](sdk/AUDIT.md). No production or independent finality claim.
