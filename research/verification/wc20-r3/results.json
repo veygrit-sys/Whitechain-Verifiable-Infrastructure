@@ -1,0 +1,25 @@
+{
+  "mainnet-super.json": {
+    "status_raw": 2,
+    "gap": 472120,
+    "game": "0x1d42204886f084be6cd5df70eda1d3bfc6187161",
+    "withdrawal": "HOLD: no withdrawal proof or independent finality"
+  },
+  "testnet-super.json": {
+    "status_raw": 2,
+    "gap": 747918,
+    "game": "0x4eb57a9545c2b1bdaa1d102b8b5e07f18d83c4e6",
+    "withdrawal": "HOLD: no withdrawal proof or independent finality"
+  },
+  "panel_switches": {
+    "n": 210,
+    "full": 1008532,
+    "delta": 463888,
+    "improved": 210
+  },
+  "nine_schedules": {
+    "busy": 18,
+    "crashes": 18,
+    "sqlite_lean_matches": 72
+  }
+}
