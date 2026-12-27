@@ -1,0 +1,3 @@
+'stepShift' depends on axioms: [propext]
+'orderPeriod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'orderPeriodResidue' depends on axioms: [propext, Classical.choice, Quot.sound]
