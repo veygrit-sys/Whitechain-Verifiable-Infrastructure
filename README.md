@@ -91,3 +91,5 @@ WCQ-355で途中入金のある二資産費用の判定を比較し、逐次検�
 WCQ-420で公約数による部分和照合の縮約を比較し、候補棄却の多い条件と公約数1での退行を分けて記録した。[検証](research/improvement-runs/20261227-0650-CI05/README.md)
 
 - [2026-12-27 07:50 JST · WCQ-455 共通時計誤差の合成検査](research/improvement-runs/20261227-0750-CI05/README.md)。
+
+- [2026-12-27 · WCQ-494 第一段の有限格子と丸め差](research/improvement-runs/20261227-0850-CI05/README.md)。
