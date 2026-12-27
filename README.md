@@ -93,3 +93,5 @@ WCQ-420で公約数による部分和照合の縮約を比較し、候補棄却�
 - [2026-12-27 07:50 JST · WCQ-455 共通時計誤差の合成検査](research/improvement-runs/20261227-0750-CI05/README.md)。
 
 - [2026-12-27 · WCQ-494 第一段の有限格子と丸め差](research/improvement-runs/20261227-0850-CI05/README.md)。
+
+- [2026-12-27 · WCQ-355 確定返金と二層費用](research/improvement-runs/20261227-0950-CI05/README.md)。

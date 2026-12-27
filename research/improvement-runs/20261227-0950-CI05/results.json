@@ -1,0 +1,5 @@
+{
+  "conditions": 6561,
+  "net_only_false_acceptance": 750,
+  "gross_only_false_rejection": 1290
+}
